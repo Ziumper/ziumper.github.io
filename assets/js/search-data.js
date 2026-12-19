@@ -48,7 +48,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-new-n8n-tool",
+        },{id: "post-bash-from-scratch-shell-scripts-sh-vs-bash-and-safe-deployments",
+        
+          title: "Bash from scratch: shell scripts, sh vs bash, and safe deployments",
+        
+        description: "A practical introduction to bash scripting: syntax, quoting, error handling, the differences between sh, dash and bash, and a deployment script with locking, a health check and automatic rollback.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/bash-scripting-basics/";
+          
+        },
+      },{id: "post-new-n8n-tool",
         
           title: "New n8n Tool!",
         

@@ -48,7 +48,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/pl/cv/";
           },
-        },{id: "post-nowe-narzędzie-n8n",
+        },{id: "post-bash-od-podstaw-skrypty-powłoki-różnice-między-sh-i-bash-oraz-bezpieczne-wdrożenia",
+        
+          title: "Bash od podstaw: skrypty powłoki, różnice między sh i bash oraz bezpieczne wdrożenia...",
+        
+        description: "Praktyczne wprowadzenie do pisania skryptów w bashu: składnia, cytowanie, obsługa błędów, różnice między sh, dash i bash oraz skrypt wdrożeniowy z blokadą, healthcheckiem i automatycznym rollbackiem.",
+        section: "Posty",
+        handler: () => {
+          
+            window.location.href = "/pl/blog/2026/bash-scripting-basics/";
+          
+        },
+      },{id: "post-nowe-narzędzie-n8n",
         
           title: "Nowe narzędzie n8n!",
         
