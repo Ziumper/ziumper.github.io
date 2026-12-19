@@ -49,6 +49,37 @@ table.table a {
   }
 }
 
+// MDB's amber buttons use a hard-coded #ffa000 with !important, which is a
+// different hue from the theme and too light on white (2.0:1 contrast).
+// Map them to the theme color so they follow light/dark mode and stay readable.
+.btn.btn-amber {
+  color: var(--global-hover-text-color) !important;
+  background-color: var(--global-theme-color) !important;
+
+  &:hover,
+  &:focus {
+    color: var(--global-hover-text-color) !important;
+    filter: brightness(1.1);
+  }
+}
+
+.btn.btn-outline-amber {
+  color: var(--global-theme-color) !important;
+  border-color: var(--global-theme-color) !important;
+
+  &:hover,
+  &:focus {
+    color: var(--global-hover-text-color) !important;
+    background-color: var(--global-theme-color) !important;
+  }
+}
+
+// Bootstrap's .table sets dark text; keep table text readable in dark mode
+// even before (or without) JS adding .table-dark.
+html[data-theme="dark"] .table {
+  color: var(--global-text-color);
+}
+
 .table-dark {
   background-color: transparent;
   &.table-bordered {
@@ -650,7 +681,7 @@ footer.sticky-bottom {
     }
 
     &.active .page-link {
-      color: $white-color;
+      color: var(--global-hover-text-color);
       background-color: var(--global-theme-color);
 
       &:hover {
@@ -954,7 +985,7 @@ figure.highlight {
 }
 
 pre {
-  color: var(--global-theme-color);
+  color: var(--global-text-color);
   background-color: var(--global-code-bg-color);
   border-radius: 6px;
   padding: 6px 12px;
