@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" role="img" aria-label="Everything by hand / Discrete tasks / Pair programming / Agent writes, you read / Spec in the morning, tests at night / Dark factory">
+<title>Everything by hand / Discrete tasks / Pair programming / Agent writes, you read / Spec in the morning, tests at night / Dark factory</title>
+<defs>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="2.4" fill="#000" opacity="0.18"/>
+  </pattern>
+  <pattern id="dotsW" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="2" fill="#fff" opacity="0.12"/>
+  </pattern>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+    <feOffset dx="5" dy="5" in="SourceAlpha" result="o"/>
+    <feFlood flood-color="#000" flood-opacity="0.85"/>
+    <feComposite in2="o" operator="in"/>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  
+</defs>
+<rect width="1200" height="820" fill="#fff"/>
+<clipPath id="p0"><rect x="17" y="15" width="380" height="380"/></clipPath>
+<g clip-path="url(#p0)"><rect x="17" y="15" width="380" height="380" fill="#ffe9a8"/><rect x="17" y="15" width="380" height="380" fill="url(#dots)"/><rect x="17" y="290" width="380" height="14" fill="#b07a4a" stroke="#1b1b1b" stroke-width="4"/><g transform="translate(147.0,360) scale(0.85)" stroke-linejoin="round">
+    
+    <path d="M-30,-82 L-42,-36" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-30,-82 L-42,-36" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/>
+    <path d="M30,-82 L42,-36" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M30,-82 L42,-36" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/>
+    <rect x="-24" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="6" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+    <path d="M-32,-90 Q0,-100 32,-90 L28,-26 L-28,-26 Z" fill="#ff7a45" stroke="#1b1b1b" stroke-width="4"/>
+    <circle cx="0" cy="-138" r="34" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="4"/>
+    <path d="M-34,-140 Q-36,-178 0,-176 Q36,-178 34,-140 Q22,-160 0,-156 Q-20,-160 -34,-140 Z" fill="#5a3a22" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-13" cy="-138" r="4.5" fill="#1b1b1b"/><circle cx="13" cy="-138" r="4.5" fill="#1b1b1b"/>
+    <path d="M-12,-118 Q0,-106 12,-118" fill="none" stroke="#1b1b1b" stroke-width="3.5" stroke-linecap="round"/>
+</g><g transform="translate(277.0,290) scale(1.0)" stroke-linejoin="round">
+    <rect x="-50" y="-70" width="100" height="66" rx="6" fill="#3a3f4b" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-42" y="-62" width="84" height="50" fill="#1e2230"/>
+    <rect x="-38" y="-58" width="40" height="5" rx="2" fill="#ff7a45"/><rect x="-30" y="-47" width="47" height="5" rx="2" fill="#3bd16f"/><rect x="-38" y="-36" width="30" height="5" rx="2" fill="#4fb3ff"/><rect x="-30" y="-25" width="37" height="5" rx="2" fill="#fff36b"/>
+    <path d="M-62,-4 L62,-4 L70,8 L-70,8 Z" fill="#c9ccd4" stroke="#1b1b1b" stroke-width="4"/>
+</g><g>
+  <path d="M207.0,156.7 L177.0,185 L185.3,139.5 Z" fill="#fff" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="277.0" cy="125" rx="105" ry="50" fill="#fff" stroke="#1b1b1b" stroke-width="4"/>
+  <path d="M207.0,156.7 L177.0,185 L185.3,139.5 Z" fill="#fff" stroke="none" transform="translate(0,0)"/>
+  <ellipse cx="277.0" cy="125" rx="103.0" ry="48.0" fill="#fff"/>
+  <text x="277.0" y="120.0" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">I'll write</text>
+<text x="277.0" y="145.3" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">it myself!</text>
+</g><g filter="url(#shadow)"><rect x="29" y="27" width="150" height="40" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="4"/></g><text x="104" y="54.7" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#fff">LEVEL 0</text></g>
+<rect x="17" y="351" width="380" height="44" fill="#fff36b" stroke="#1b1b1b" stroke-width="4"/>
+<text x="207.0" y="380.0" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="20" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Everything by hand</text>
+<rect x="17" y="15" width="380" height="380" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+<clipPath id="p1"><rect x="412" y="15" width="380" height="380"/></clipPath>
+<g clip-path="url(#p1)"><rect x="412" y="15" width="380" height="380" fill="#cde9ff"/><rect x="412" y="15" width="380" height="380" fill="url(#dots)"/><rect x="412" y="290" width="380" height="14" fill="#b07a4a" stroke="#1b1b1b" stroke-width="4"/><g transform="translate(522.0,360) scale(0.85)" stroke-linejoin="round">
+    
+    <path d="M-30,-82 L-42,-36" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-30,-82 L-42,-36" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/>
+    <path d="M30,-82 L42,-36" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M30,-82 L42,-36" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/>
+    <rect x="-24" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="6" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+    <path d="M-32,-90 Q0,-100 32,-90 L28,-26 L-28,-26 Z" fill="#ff7a45" stroke="#1b1b1b" stroke-width="4"/>
+    <circle cx="0" cy="-138" r="34" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="4"/>
+    <path d="M-34,-140 Q-36,-178 0,-176 Q36,-178 34,-140 Q22,-160 0,-156 Q-20,-160 -34,-140 Z" fill="#5a3a22" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-13" cy="-138" r="4.5" fill="#1b1b1b"/><circle cx="13" cy="-138" r="4.5" fill="#1b1b1b"/>
+    <path d="M-12,-118 Q0,-106 12,-118" fill="none" stroke="#1b1b1b" stroke-width="3.5" stroke-linecap="round"/>
+</g><g transform="translate(612.0,290) scale(0.9)" stroke-linejoin="round">
+    <rect x="-50" y="-70" width="100" height="66" rx="6" fill="#3a3f4b" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-42" y="-62" width="84" height="50" fill="#1e2230"/>
+    <rect x="-38" y="-58" width="40" height="5" rx="2" fill="#ff7a45"/><rect x="-30" y="-47" width="47" height="5" rx="2" fill="#3bd16f"/><rect x="-38" y="-36" width="30" height="5" rx="2" fill="#4fb3ff"/><rect x="-30" y="-25" width="37" height="5" rx="2" fill="#fff36b"/>
+    <path d="M-62,-4 L62,-4 L70,8 L-70,8 Z" fill="#c9ccd4" stroke="#1b1b1b" stroke-width="4"/>
+</g><g transform="translate(732.0,350) scale(0.62)" stroke-linejoin="round">
+    
+    <path d="M-40,-70 L-62,-112" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M-40,-70 L-62,-112" stroke="#4fb3ff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M40,-70 L66,-40" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M40,-70 L66,-40" stroke="#4fb3ff" stroke-width="7" stroke-linecap="round"/>
+    <rect x="-26" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="10" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-42" y="-84" width="84" height="68" rx="10" fill="#4fb3ff" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-20" y="-70" width="40" height="26" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-8" cy="-57" r="4" fill="#ff3b3b"/><circle cx="6" cy="-57" r="4" fill="#3bd16f"/>
+    <line x1="0" y1="-160" x2="0" y2="-178" stroke="#1b1b1b" stroke-width="4"/>
+    <circle cx="0" cy="-182" r="7" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="-40" y="-160" width="80" height="70" rx="16" fill="#4fb3ff" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-48" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="38" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-17" cy="-128" r="5" fill="#1b1b1b"/><circle cx="17" cy="-128" r="5" fill="#1b1b1b"/>
+    <path d="M-16,-108 Q0,-96 16,-108" fill="none" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/>
+</g><g transform="translate(684.0,262) rotate(-12)">
+    <rect x="-34" y="-44" width="68" height="84" fill="#fff" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-24" y="-30" width="32" height="6" fill="#1b1b1b"/>
+    <rect x="-24" y="-16" width="48" height="4" fill="#999"/>
+    <rect x="-24" y="-6" width="44" height="4" fill="#999"/>
+    <rect x="-24" y="4" width="40" height="4" fill="#999"/>
+    <text x="0" y="29.6" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1b1b">test</text>
+</g><g>
+  <path d="M656.1,139.7 L730.0,240 L633.4,154.6 Z" fill="#fff" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="582.0" cy="120" rx="90" ry="48" fill="#fff" stroke="#1b1b1b" stroke-width="4"/>
+  <path d="M656.1,139.7 L730.0,240 L633.4,154.6 Z" fill="#fff" stroke="none" transform="translate(0,0)"/>
+  <ellipse cx="582.0" cy="120" rx="88.0" ry="46.0" fill="#fff"/>
+  <text x="582.0" y="115.0" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Test</text>
+<text x="582.0" y="140.3" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">done!</text>
+</g><g filter="url(#shadow)"><rect x="424" y="27" width="150" height="40" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="4"/></g><text x="499" y="54.7" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#fff">LEVEL 1</text></g>
+<rect x="412" y="351" width="380" height="44" fill="#fff36b" stroke="#1b1b1b" stroke-width="4"/>
+<text x="602.0" y="380.0" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="20" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Discrete tasks</text>
+<rect x="412" y="15" width="380" height="380" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+<clipPath id="p2"><rect x="807" y="15" width="380" height="380"/></clipPath>
+<g clip-path="url(#p2)"><rect x="807" y="15" width="380" height="380" fill="#d9f7c9"/><rect x="807" y="15" width="380" height="380" fill="url(#dots)"/><rect x="807" y="290" width="380" height="14" fill="#b07a4a" stroke="#1b1b1b" stroke-width="4"/><g transform="translate(912.0,360) scale(0.85)" stroke-linejoin="round">
+    
+    <path d="M-30,-82 L-42,-36" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-30,-82 L-42,-36" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/>
+    <path d="M30,-82 L42,-36" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M30,-82 L42,-36" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/>
+    <rect x="-24" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="6" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+    <path d="M-32,-90 Q0,-100 32,-90 L28,-26 L-28,-26 Z" fill="#ff7a45" stroke="#1b1b1b" stroke-width="4"/>
+    <circle cx="0" cy="-138" r="34" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="4"/>
+    <path d="M-34,-140 Q-36,-178 0,-176 Q36,-178 34,-140 Q22,-160 0,-156 Q-20,-160 -34,-140 Z" fill="#5a3a22" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-13" cy="-138" r="4.5" fill="#1b1b1b"/><circle cx="13" cy="-138" r="4.5" fill="#1b1b1b"/>
+    <path d="M-12,-118 Q0,-106 12,-118" fill="none" stroke="#1b1b1b" stroke-width="3.5" stroke-linecap="round"/>
+</g><g transform="translate(997.0,290) scale(1.0)" stroke-linejoin="round">
+    <rect x="-50" y="-70" width="100" height="66" rx="6" fill="#3a3f4b" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-42" y="-62" width="84" height="50" fill="#1e2230"/>
+    <rect x="-38" y="-58" width="40" height="5" rx="2" fill="#ff7a45"/><rect x="-30" y="-47" width="47" height="5" rx="2" fill="#3bd16f"/><rect x="-38" y="-36" width="30" height="5" rx="2" fill="#4fb3ff"/><rect x="-30" y="-25" width="37" height="5" rx="2" fill="#fff36b"/>
+    <path d="M-62,-4 L62,-4 L70,8 L-70,8 Z" fill="#c9ccd4" stroke="#1b1b1b" stroke-width="4"/>
+</g><g transform="translate(1092.0,354) scale(0.72)" stroke-linejoin="round">
+    
+    <path d="M-40,-70 L-70,-52" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M-40,-70 L-70,-52" stroke="#4fb3ff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M40,-70 L78,-62" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M40,-70 L78,-62" stroke="#4fb3ff" stroke-width="7" stroke-linecap="round"/>
+    <rect x="-26" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="10" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-42" y="-84" width="84" height="68" rx="10" fill="#4fb3ff" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-20" y="-70" width="40" height="26" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-8" cy="-57" r="4" fill="#ff3b3b"/><circle cx="6" cy="-57" r="4" fill="#3bd16f"/>
+    <line x1="0" y1="-160" x2="0" y2="-178" stroke="#1b1b1b" stroke-width="4"/>
+    <circle cx="0" cy="-182" r="7" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="-40" y="-160" width="80" height="70" rx="16" fill="#4fb3ff" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-48" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="38" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-17" cy="-128" r="5" fill="#1b1b1b"/><circle cx="17" cy="-128" r="5" fill="#1b1b1b"/>
+    <path d="M-16,-108 Q0,-96 16,-108" fill="none" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/>
+</g><g>
+  <path d="M1084.2,138.4 L1077.0,190 L1053.9,153.0 Z" fill="#fff" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="997.0" cy="115" rx="110" ry="50" fill="#fff" stroke="#1b1b1b" stroke-width="4"/>
+  <path d="M1084.2,138.4 L1077.0,190 L1053.9,153.0 Z" fill="#fff" stroke="none" transform="translate(0,0)"/>
+  <ellipse cx="997.0" cy="115" rx="108.0" ry="48.0" fill="#fff"/>
+  <text x="997.0" y="110.0" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">How about</text>
+<text x="997.0" y="135.3" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">this?</text>
+</g><g filter="url(#shadow)"><rect x="819" y="27" width="150" height="40" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="4"/></g><text x="894" y="54.7" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#fff">LEVEL 2</text></g>
+<rect x="807" y="351" width="380" height="44" fill="#fff36b" stroke="#1b1b1b" stroke-width="4"/>
+<text x="997.0" y="380.0" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="20" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Pair programming</text>
+<rect x="807" y="15" width="380" height="380" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+<clipPath id="p3"><rect x="17" y="420" width="380" height="380"/></clipPath>
+<g clip-path="url(#p3)"><rect x="17" y="420" width="380" height="380" fill="#ffd6e3"/><rect x="17" y="420" width="380" height="380" fill="url(#dots)"/><rect x="17" y="695" width="380" height="14" fill="#b07a4a" stroke="#1b1b1b" stroke-width="4"/><g transform="translate(92.0,759) scale(0.72)" stroke-linejoin="round">
+    
+    <path d="M-40,-70 L-70,-52" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M-40,-70 L-70,-52" stroke="#4fb3ff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M40,-70 L78,-62" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M40,-70 L78,-62" stroke="#4fb3ff" stroke-width="7" stroke-linecap="round"/>
+    <rect x="-26" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="10" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-42" y="-84" width="84" height="68" rx="10" fill="#4fb3ff" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-20" y="-70" width="40" height="26" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-8" cy="-57" r="4" fill="#ff3b3b"/><circle cx="6" cy="-57" r="4" fill="#3bd16f"/>
+    <line x1="0" y1="-160" x2="0" y2="-178" stroke="#1b1b1b" stroke-width="4"/>
+    <circle cx="0" cy="-182" r="7" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="-40" y="-160" width="80" height="70" rx="16" fill="#4fb3ff" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-48" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="38" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-17" cy="-128" r="5" fill="#1b1b1b"/><circle cx="17" cy="-128" r="5" fill="#1b1b1b"/>
+    <path d="M-16,-108 Q0,-96 16,-108" fill="none" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/>
+</g><g transform="translate(167.0,695) scale(0.9)" stroke-linejoin="round">
+    <rect x="-50" y="-70" width="100" height="66" rx="6" fill="#3a3f4b" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-42" y="-62" width="84" height="50" fill="#1e2230"/>
+    <rect x="-38" y="-58" width="40" height="5" rx="2" fill="#ff7a45"/><rect x="-30" y="-47" width="47" height="5" rx="2" fill="#3bd16f"/><rect x="-38" y="-36" width="30" height="5" rx="2" fill="#4fb3ff"/><rect x="-30" y="-25" width="37" height="5" rx="2" fill="#fff36b"/>
+    <path d="M-62,-4 L62,-4 L70,8 L-70,8 Z" fill="#c9ccd4" stroke="#1b1b1b" stroke-width="4"/>
+</g><g transform="translate(337.0,765) scale(0.85)" stroke-linejoin="round">
+    
+    <path d="M-30,-82 L-60,-62" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-30,-82 L-60,-62" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/>
+    <path d="M30,-82 L62,-62" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M30,-82 L62,-62" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/>
+    <rect x="-24" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="6" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+    <path d="M-32,-90 Q0,-100 32,-90 L28,-26 L-28,-26 Z" fill="#ff7a45" stroke="#1b1b1b" stroke-width="4"/>
+    <circle cx="0" cy="-138" r="34" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="4"/>
+    <path d="M-34,-140 Q-36,-178 0,-176 Q36,-178 34,-140 Q22,-160 0,-156 Q-20,-160 -34,-140 Z" fill="#5a3a22" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-13" cy="-138" r="4.5" fill="#1b1b1b"/><circle cx="13" cy="-138" r="4.5" fill="#1b1b1b"/>
+    <path d="M-12,-112 Q0,-122 12,-112" fill="none" stroke="#1b1b1b" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M42,-160 q8,14 0,20 q-8,-6 0,-20z" fill="#7fd3ff" stroke="#1b1b1b" stroke-width="2.5"/>
+    <path d="M-46,-150 q7,12 0,17 q-7,-5 0,-17z" fill="#7fd3ff" stroke="#1b1b1b" stroke-width="2.5"/>
+</g><g stroke="#1b1b1b" stroke-width="3">
+  <path d="M235.0,545 L299.0,545 L299.0,735 q-8,14 -16,0 q-8,-14 -16,0 q-8,14 -16,0 q-8,-14 -16,0 Z" fill="#fff"/>
+  <rect x="243.0" y="555" width="24" height="7" fill="#ff6b6b" stroke="none"/><rect x="243.0" y="570" width="41" height="7" fill="#3bd16f" stroke="none"/><rect x="243.0" y="585" width="32" height="7" fill="#3bd16f" stroke="none"/><rect x="243.0" y="600" width="49" height="7" fill="#ff6b6b" stroke="none"/><rect x="243.0" y="615" width="40" height="7" fill="#3bd16f" stroke="none"/><rect x="243.0" y="630" width="31" height="7" fill="#3bd16f" stroke="none"/><rect x="243.0" y="645" width="48" height="7" fill="#ff6b6b" stroke="none"/><rect x="243.0" y="660" width="39" height="7" fill="#3bd16f" stroke="none"/><rect x="243.0" y="675" width="30" height="7" fill="#3bd16f" stroke="none"/><rect x="243.0" y="690" width="47" height="7" fill="#ff6b6b" stroke="none"/><rect x="243.0" y="705" width="38" height="7" fill="#3bd16f" stroke="none"/><rect x="243.0" y="720" width="29" height="7" fill="#3bd16f" stroke="none"/>
+</g><g>
+  <path d="M290.0,524.0 L327.0,580 L270.0,543.1 Z" fill="#fff" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="177.0" cy="515" rx="125" ry="52" fill="#fff" stroke="#1b1b1b" stroke-width="4"/>
+  <path d="M290.0,524.0 L327.0,580 L270.0,543.1 Z" fill="#fff" stroke="none" transform="translate(0,0)"/>
+  <ellipse cx="177.0" cy="515" rx="123.0" ry="50.0" fill="#fff"/>
+  <text x="177.0" y="510.1" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">My life</text>
+<text x="177.0" y="535.4" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">is diffs...</text>
+</g><g filter="url(#shadow)"><rect x="29" y="432" width="150" height="40" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="4"/></g><text x="104" y="459.7" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#fff">LEVEL 3</text></g>
+<rect x="17" y="756" width="380" height="44" fill="#fff36b" stroke="#1b1b1b" stroke-width="4"/>
+<text x="207.0" y="785.0" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="20" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Agent writes, you read</text>
+<rect x="17" y="420" width="380" height="380" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+<clipPath id="p4"><rect x="412" y="420" width="380" height="380"/></clipPath>
+<g clip-path="url(#p4)"><rect x="412" y="420" width="380" height="380" fill="#e6d9ff"/><rect x="412" y="420" width="380" height="380" fill="url(#dots)"/><rect x="412" y="695" width="380" height="14" fill="#b07a4a" stroke="#1b1b1b" stroke-width="4"/><g transform="translate(512.0,759) scale(0.72)" stroke-linejoin="round">
+    
+    <path d="M-40,-70 L-70,-52" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M-40,-70 L-70,-52" stroke="#4fb3ff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M40,-70 L78,-62" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M40,-70 L78,-62" stroke="#4fb3ff" stroke-width="7" stroke-linecap="round"/>
+    <rect x="-26" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="10" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-42" y="-84" width="84" height="68" rx="10" fill="#4fb3ff" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-20" y="-70" width="40" height="26" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-8" cy="-57" r="4" fill="#ff3b3b"/><circle cx="6" cy="-57" r="4" fill="#3bd16f"/>
+    <line x1="0" y1="-160" x2="0" y2="-178" stroke="#1b1b1b" stroke-width="4"/>
+    <circle cx="0" cy="-182" r="7" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="-40" y="-160" width="80" height="70" rx="16" fill="#4fb3ff" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-48" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="38" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-17" cy="-128" r="5" fill="#1b1b1b"/><circle cx="17" cy="-128" r="5" fill="#1b1b1b"/>
+    <path d="M-16,-108 Q0,-96 16,-108" fill="none" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/>
+</g><g transform="translate(582.0,695) scale(0.9)" stroke-linejoin="round">
+    <rect x="-50" y="-70" width="100" height="66" rx="6" fill="#3a3f4b" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-42" y="-62" width="84" height="50" fill="#1e2230"/>
+    <rect x="-38" y="-58" width="40" height="5" rx="2" fill="#ff7a45"/><rect x="-30" y="-47" width="47" height="5" rx="2" fill="#3bd16f"/><rect x="-38" y="-36" width="30" height="5" rx="2" fill="#4fb3ff"/><rect x="-30" y="-25" width="37" height="5" rx="2" fill="#fff36b"/>
+    <path d="M-62,-4 L62,-4 L70,8 L-70,8 Z" fill="#c9ccd4" stroke="#1b1b1b" stroke-width="4"/>
+</g><g transform="translate(712.0,765) scale(0.85)" stroke-linejoin="round">
+    
+    <path d="M-30,-82 L-44,-36" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-30,-82 L-44,-36" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/>
+    <path d="M30,-82 L58,-130" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/>
+    <path d="M30,-82 L58,-130" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="60" cy="-134" r="9" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="-24" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="6" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+    <path d="M-32,-90 Q0,-100 32,-90 L28,-26 L-28,-26 Z" fill="#ff7a45" stroke="#1b1b1b" stroke-width="4"/>
+    <circle cx="0" cy="-138" r="34" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="4"/>
+    <path d="M-34,-140 Q-36,-178 0,-176 Q36,-178 34,-140 Q22,-160 0,-156 Q-20,-160 -34,-140 Z" fill="#5a3a22" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-13" cy="-138" r="4.5" fill="#1b1b1b"/><circle cx="13" cy="-138" r="4.5" fill="#1b1b1b"/>
+    <path d="M-12,-118 Q0,-106 12,-118" fill="none" stroke="#1b1b1b" stroke-width="3.5" stroke-linecap="round"/>
+</g><line x1="787.0" y1="665" x2="757.0" y2="665" stroke="#1b1b1b" stroke-width="3" stroke-linecap="round"/><line x1="787.0" y1="681" x2="772.0" y2="681" stroke="#1b1b1b" stroke-width="3" stroke-linecap="round"/><line x1="787.0" y1="697" x2="757.0" y2="697" stroke="#1b1b1b" stroke-width="3" stroke-linecap="round"/><g>
+  <path d="M725.5,541.0 L712.0,590 L693.2,554.7 Z" fill="#fff" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="642.0" cy="515" rx="110" ry="50" fill="#fff" stroke="#1b1b1b" stroke-width="4"/>
+  <path d="M725.5,541.0 L712.0,590 L693.2,554.7 Z" fill="#fff" stroke="none" transform="translate(0,0)"/>
+  <ellipse cx="642.0" cy="515" rx="108.0" ry="48.0" fill="#fff"/>
+  <text x="642.0" y="510.1" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Back in</text>
+<text x="642.0" y="535.4" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">12 hours!</text>
+</g><g filter="url(#shadow)"><rect x="424" y="432" width="150" height="40" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="4"/></g><text x="499" y="459.7" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#fff">LEVEL 4</text></g>
+<rect x="412" y="756" width="380" height="44" fill="#fff36b" stroke="#1b1b1b" stroke-width="4"/>
+<text x="602.0" y="784.0" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="17" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Spec in the morning, tests at night</text>
+<rect x="412" y="420" width="380" height="380" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+<clipPath id="p5"><rect x="807" y="420" width="380" height="380"/></clipPath>
+<g clip-path="url(#p5)"><rect x="807" y="420" width="380" height="380" fill="#1d2238"/><rect x="807" y="420" width="380" height="380" fill="url(#dotsW)"/><rect x="870.0" y="604" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(0 877.0 650)"/><rect x="870.0" y="604" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(45 877.0 650)"/><rect x="870.0" y="604" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(90 877.0 650)"/><rect x="870.0" y="604" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(135 877.0 650)"/><rect x="870.0" y="604" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(180 877.0 650)"/><rect x="870.0" y="604" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(225 877.0 650)"/><rect x="870.0" y="604" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(270 877.0 650)"/><rect x="870.0" y="604" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(315 877.0 650)"/><circle cx="877.0" cy="650" r="34" fill="#3a3f5c" stroke="#fff3" stroke-width="2"/><circle cx="877.0" cy="650" r="11.333333333333334" fill="#1d2238"/><rect x="1125.0" y="532" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(0 1132.0 570)"/><rect x="1125.0" y="532" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(45 1132.0 570)"/><rect x="1125.0" y="532" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(90 1132.0 570)"/><rect x="1125.0" y="532" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(135 1132.0 570)"/><rect x="1125.0" y="532" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(180 1132.0 570)"/><rect x="1125.0" y="532" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(225 1132.0 570)"/><rect x="1125.0" y="532" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(270 1132.0 570)"/><rect x="1125.0" y="532" width="14" height="16" fill="#3a3f5c" stroke="#fff3" stroke-width="2" transform="rotate(315 1132.0 570)"/><circle cx="1132.0" cy="570" r="26" fill="#3a3f5c" stroke="#fff3" stroke-width="2"/><circle cx="1132.0" cy="570" r="8.666666666666666" fill="#1d2238"/><g transform="translate(977.0,750) scale(0.85)" stroke-linejoin="round">
+    
+    <path d="M-40,-70 L-70,-52" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M-40,-70 L-70,-52" stroke="#2c3a66" stroke-width="7" stroke-linecap="round"/>
+    <path d="M40,-70 L78,-62" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M40,-70 L78,-62" stroke="#2c3a66" stroke-width="7" stroke-linecap="round"/>
+    <rect x="-26" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="10" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-42" y="-84" width="84" height="68" rx="10" fill="#2c3a66" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-20" y="-70" width="40" height="26" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-8" cy="-57" r="4" fill="#ff3b3b"/><circle cx="6" cy="-57" r="4" fill="#3bd16f"/>
+    <line x1="0" y1="-160" x2="0" y2="-178" stroke="#1b1b1b" stroke-width="4"/>
+    <circle cx="0" cy="-182" r="7" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="-40" y="-160" width="80" height="70" rx="16" fill="#2c3a66" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-48" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="38" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-17" cy="-128" r="11" fill="#fff36b" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="17" cy="-128" r="11" fill="#fff36b" stroke="#1b1b1b" stroke-width="3"/>
+    <line x1="-14" y1="-105" x2="14" y2="-105" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/>
+</g><g transform="translate(1107.0,750) scale(0.6)" stroke-linejoin="round">
+    
+    <path d="M-40,-70 L-58,-30" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M-40,-70 L-58,-30" stroke="#2c3a66" stroke-width="7" stroke-linecap="round"/>
+    <path d="M40,-70 L58,-30" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M40,-70 L58,-30" stroke="#2c3a66" stroke-width="7" stroke-linecap="round"/>
+    <rect x="-26" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="10" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-42" y="-84" width="84" height="68" rx="10" fill="#2c3a66" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-20" y="-70" width="40" height="26" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-8" cy="-57" r="4" fill="#ff3b3b"/><circle cx="6" cy="-57" r="4" fill="#3bd16f"/>
+    <line x1="0" y1="-160" x2="0" y2="-178" stroke="#1b1b1b" stroke-width="4"/>
+    <circle cx="0" cy="-182" r="7" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="-40" y="-160" width="80" height="70" rx="16" fill="#2c3a66" stroke="#1b1b1b" stroke-width="4"/>
+    <rect x="-48" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+    <rect x="38" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-17" cy="-128" r="11" fill="#fff36b" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="17" cy="-128" r="11" fill="#fff36b" stroke="#1b1b1b" stroke-width="3"/>
+    <line x1="-14" y1="-105" x2="14" y2="-105" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/>
+</g><g transform="translate(872.0,720) rotate(-8)">
+    <rect x="-40" y="-30" width="80" height="60" rx="6" fill="#3bd16f" stroke="#1b1b1b" stroke-width="4"/>
+    <text x="-8" y="7.7" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">PR</text>
+    <path d="M14,-2 L22,8 L36,-12" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g>
+  <path d="M1003.0,560.6 L987.0,595 L961.6,553.5 Z" fill="#fff36b" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="1017.0" cy="515" rx="110" ry="50" fill="#fff36b" stroke="#1b1b1b" stroke-width="4"/>
+  <path d="M1003.0,560.6 L987.0,595 L961.6,553.5 Z" fill="#fff36b" stroke="none" transform="translate(0,0)"/>
+  <ellipse cx="1017.0" cy="515" rx="108.0" ry="48.0" fill="#fff36b"/>
+  <text x="1017.0" y="510.1" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Lights not</text>
+<text x="1017.0" y="535.4" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">needed.</text>
+</g><g filter="url(#shadow)"><rect x="819" y="432" width="150" height="40" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="4"/></g><text x="894" y="459.7" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#fff">LEVEL 5</text></g>
+<rect x="807" y="756" width="380" height="44" fill="#fff36b" stroke="#1b1b1b" stroke-width="4"/>
+<text x="997.0" y="785.0" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="20" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Dark factory</text>
+<rect x="807" y="420" width="380" height="380" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+</svg>
