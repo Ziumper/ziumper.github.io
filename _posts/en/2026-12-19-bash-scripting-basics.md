@@ -71,7 +71,7 @@ lrwxrwxrwx 1 root root 4 /bin/sh -> dash
 ```
 
 Ubuntu switched `/bin/sh` from bash to dash back in 6.10, mainly for faster boot times
-([Ubuntu Wiki: DashAsBinSh](https://wiki.ubuntu.com/DashAsBinSh)). Alpine has no bash at all
+([Ubuntu: Dash as /bin/sh](https://blueprints.launchpad.net/ubuntu/+spec/dash-as-bin-sh)). Alpine has no bash at all
 until you install it (`apk add bash`).
 
 ### Why does it matter?

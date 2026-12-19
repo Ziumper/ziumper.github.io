@@ -44,7 +44,7 @@ As the basis for the project, I used one of Unity's ready-made assets, [Asset Un
 
 - [Unity Character Controller](https://docs.unity3d.com/ScriptReference/CharacterController.html)
 - [Unity Unit Testing](https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/manual/index.html)
-- [Scriptable Objects](https://docs.unity3d.com/Manual/class-ScriptableObject.html)
+- [Scriptable Objects](https://docs.unity3d.com/ScriptReference/ScriptableObject.html)
 - [Quick Outline](https://assetstore.unity.com/packages/tools/particles-effects/quick-outline-115488)
 - [TextMeshPro](https://docs.unity3d.com/Packages/com.unity.textmeshpro@4.0/manual/index.html)
 - Visual Studio

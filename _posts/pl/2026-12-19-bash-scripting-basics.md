@@ -71,7 +71,7 @@ lrwxrwxrwx 1 root root 4 /bin/sh -> dash
 ```
 
 Ubuntu przełączyło `/bin/sh` z basha na dasha już w wersji 6.10, głównie ze względu na szybkość
-startu systemu ([Ubuntu Wiki: DashAsBinSh](https://wiki.ubuntu.com/DashAsBinSh)). W Alpine nie ma basha
+startu systemu ([Ubuntu: Dash as /bin/sh](https://blueprints.launchpad.net/ubuntu/+spec/dash-as-bin-sh)). W Alpine nie ma basha
 wcale, dopóki go nie doinstalujesz (`apk add bash`).
 
 ### Dlaczego to ma znaczenie?
