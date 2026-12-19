@@ -59,6 +59,17 @@ ninja.data = [{
             window.location.href = "/pl/blog/2026/bash-scripting-basics/";
           
         },
+      },{id: "post-software-factories-jak-w-2026-roku-buduje-się-oprogramowanie-z-agentami-ai",
+        
+          title: "Software factories: jak w 2026 roku buduje się oprogramowanie z agentami AI",
+        
+        description: "Czym jest „software factory” w erze agentów AI, skąd wziął się termin „dark factory”, jakie praktyki naprawdę działają (specyfikacje, ADR-y, AGENTS.md, równoległe agenty, bramki weryfikacji) i jak zbudować własną małą fabrykę bez wielkiego budżetu.",
+        section: "Posty",
+        handler: () => {
+          
+            window.location.href = "/pl/blog/2026/ai-software-factories/";
+          
+        },
       },{id: "post-nowe-narzędzie-n8n",
         
           title: "Nowe narzędzie n8n!",
