@@ -44,6 +44,10 @@ In the rest of the post I expand on these points. In order:
 - the three cases: a CRUD, a modular monolith module and a complex domain,
 - examples in PHP.
 
+I expanded the code from this post into seven example projects in PHP and Laravel, one for each concept discussed:
+layered architecture, Vertical Slice, modular monolith, hexagonal architecture with DDD, CQRS, Event Sourcing and a saga.
+You can find them in the [Ziumper/software-architectures](https://github.com/Ziumper/software-architectures) repository. Each project has a README that explains the concept.
+
 ## Architectures worth knowing
 
 - **Layered (N-tier):** presentation → business logic → data access.
@@ -533,6 +537,8 @@ The whole thing in one sentence:
 
 ## Further reading
 
+- [Ziumper/software-architectures](https://github.com/Ziumper/software-architectures): my example PHP and Laravel projects for this post,
+  one for each concept.
 - Eric Evans, _Domain-Driven Design: Tackling Complexity in the Heart of Software_: the book
   that started DDD.
 - Vaughn Vernon, _Implementing Domain-Driven Design_: a more practical take on the same topics.

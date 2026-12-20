@@ -44,6 +44,10 @@ W dalszej części posta rozwijam te punkty. Po kolei:
 - omawiam trzy przypadki: CRUD, moduł modularnego monolitu i złożoną domenę,
 - pokazuję przykłady w PHP.
 
+Kod z tego posta rozwinąłem w siedem przykładowych projektów w PHP i Laravelu, po jednym na każdy omawiany koncept:
+architektura warstwowa, Vertical Slice, modularny monolit, architektura heksagonalna z DDD, CQRS, Event Sourcing i saga.
+Znajdziesz je w repozytorium [Ziumper/software-architectures](https://github.com/Ziumper/software-architectures). Każdy projekt ma README z opisem konceptu.
+
 ## Jakie architektury warto znać
 
 - **Warstwowa (Layered, N-tier):** prezentacja → logika biznesowa → dostęp do danych.
@@ -533,6 +537,8 @@ Całość w jednym zdaniu:
 
 ## Od czego zacząć czytanie
 
+- [Ziumper/software-architectures](https://github.com/Ziumper/software-architectures): moje przykładowe projekty w PHP i Laravelu do tego posta,
+  po jednym na każdy koncept.
 - Eric Evans, _Domain-Driven Design: Tackling Complexity in the Heart of Software_: książka,
   od której zaczęło się DDD.
 - Vaughn Vernon, _Implementing Domain-Driven Design_: bardziej praktyczne podejście do tych samych tematów.
