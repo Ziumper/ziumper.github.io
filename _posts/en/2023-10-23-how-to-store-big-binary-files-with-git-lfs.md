@@ -6,7 +6,10 @@ tags: git game-dev unity unreal-engine
 categories: tutorials
 description: A hacky way of storing bigger files in git.
 giscus_comments: true
+thumbnail: assets/img/posts/git-lfs/thumbnail.svg
 ---
+
+{% include figure.liquid path="assets/img/posts/git-lfs/banner.svg" class="img-fluid rounded z-depth-1" alt="Illustration: balloons lift a 2 GB crate up to the Google Drive cloud" zoomable=true %}
 
 # Transfer adapter
 
@@ -68,6 +71,8 @@ git init
 
 Also add the remote server link. That can be done now or later.
 For GitLab you can follow this simple tutorial: [link to git](https://docs.gitlab.com/tutorials/learn_git/)
+
+{% include figure.liquid path="assets/img/posts/git-lfs/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Two-panel comic: the robot cannot fit a 2 GB crate with Hero.psd into the repo mailbox; with Git LFS balloons lift the crate to Google Drive and only an oid sha256 pointer goes into the mailbox" zoomable=true %}
 
 # Lfs setup
 

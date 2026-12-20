@@ -6,7 +6,10 @@ tags: git
 categories: tutorials
 description: How to start working with GIT. A basic guide to what git is and how to use it for version control.
 giscus_comments: true
+thumbnail: assets/img/posts/how-to-start-with-git/thumbnail.svg
 ---
+
+{% include figure.liquid path="assets/img/posts/how-to-start-with-git/banner.svg" class="img-fluid rounded z-depth-1" alt="Illustration: a commit tree with branches growing after git init" zoomable=true %}
 
 I was wondering what GIT means. Here is what I have found:
 
@@ -86,6 +89,8 @@ git commit -m "Add hello there file"
 ```
 
 commit – is a command that saves a snapshot of the “box” that we staged.
+
+{% include figure.liquid path="assets/img/posts/how-to-start-with-git/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Three-panel comic: git init plants a repository in a .git pot, git add puts hello.html into a staging box, and git commit takes a photo of the box as commit 1a2b3c4" zoomable=true %}
 
 # Commit message standards
 

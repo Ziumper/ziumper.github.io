@@ -5,7 +5,10 @@ date: 2025-10-07
 tags: php
 description: "How the trailing comma in PHP makes a programmer's life easier when working with function and constructor arguments."
 giscus_comments: true
+thumbnail: assets/img/posts/trailing-comma/thumbnail.svg
 ---
+
+{% include figure.liquid path="assets/img/posts/trailing-comma/banner.svg" class="img-fluid rounded z-depth-1" alt="Illustration: a smiling comma and a train of $name, $age and $email wagons" zoomable=true %}
 
 Have you ever added a new argument to a function or constructor in PHP and forgotten to add a comma at the end of the previous line? It's a common mistake that can lead to unnecessary fixes and frustration.
 
@@ -37,6 +40,8 @@ class User {
     }
 }
 ```
+
+{% include figure.liquid path="assets/img/posts/trailing-comma/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Two-panel comic: the $age wagon has no comma coupler, so the new $email wagon derails with a Parse error; when every wagon has a comma, the new one joins with a single line in the diff" zoomable=true %}
 
 ### ✅ Example with trailing comma
 

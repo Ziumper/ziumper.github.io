@@ -4,9 +4,11 @@ title: "Funkcje tablicowe: ['array_filter','array_merge'] - Przegląd PHP #1"
 date: 2025-03-12
 tags: php
 description: Przegląd najczęściej wykorzystywanych funkcji w języku PHP do pracy z tablicami. Kiedy i jak ich używać w optymalny sposób.
-thumbnail: assets/img/posts/new-php-logo.png
+thumbnail: assets/img/posts/php-array-filter/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/php-array-filter/banner.svg" class="img-fluid rounded z-depth-1" alt="Ilustracja: lejek array_filter pod logo PHP, z którego wypadają wartości null" zoomable=true %}
 
 Rozpoczynam cykl, w którym robię przegląd najbardziej użytecznych funkcji PHP
 i jak najefektywniej z nich korzystać. Nie ma to jak dobra ściąga przed rozmową kwalifikacyjną.
@@ -25,6 +27,8 @@ w kilku popularnych frameworkach PHP, z którymi miałem styczność w pracy pro
 - [Laravel](https://github.com/laravel/laravel) - w przeciwieństwie do Symfony tutaj wszystko zmienia się szybko z wersji na wersję, ale ma to też swoje plusy, bo szybko możemy
   zbudować prototyp. Gdzie, jak nie tam, znajdę naprawdę sporo ciekawych zastosowań funkcji tablicowych?
 - [Rector](https://github.com/rectorphp/rector) - Moje ulubione narzędzie do pracy ze starym kodem PHP. Myślę, że może całkiem nieźle pokazać zastosowania funkcji tablicowych.
+
+{% include figure.liquid path="assets/img/posts/php-array-filter/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks: fabryka z taśmą, na której jadą wartości 1, null, 7 i null; maszyna array_filter ze statyczną funkcją przepuszcza tylko 1 i 7, a null wpadają do kosza" zoomable=true %}
 
 ## Przykład z array_filter
 

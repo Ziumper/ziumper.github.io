@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="lfs balloons">
+<title>lfs balloons</title>
+<defs>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="2.4" fill="#000" opacity="0.18"/>
+  </pattern>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+    <feOffset dx="5" dy="5" in="SourceAlpha" result="o"/>
+    <feFlood flood-color="#000" flood-opacity="0.85"/>
+    <feComposite in2="o" operator="in"/>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#1b1b1b"/>
+  </marker>
+</defs>
+<rect width="600" height="600" fill="#fff"/>
+<clipPath id="P"><rect x="10" y="10" width="580" height="580"/></clipPath><g clip-path="url(#P)"><rect x="10" y="10" width="580" height="580" fill="#cfe8ff"/><rect x="10" y="10" width="580" height="580" fill="url(#dots)"/><g filter="url(#shadow)"><path d="M120,170 a60,60 0 0 1 100,-50 a80,80 0 0 1 150,10 a60,60 0 0 1 60,100 L140,230 a50,50 0 0 1 -20,-60 Z" fill="#fff" stroke="#1b1b1b" stroke-width="5"/></g><text x="290" y="200" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="24" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >Google Drive</text><line x1="230" y1="350" x2="300" y2="440" stroke="#1b1b1b" stroke-width="3"/><ellipse cx="230" cy="310" rx="38" ry="46" fill="#ff6b6b" stroke="#1b1b1b" stroke-width="4"/><line x1="300" y1="350" x2="300" y2="440" stroke="#1b1b1b" stroke-width="3"/><ellipse cx="300" cy="310" rx="38" ry="46" fill="#ffd36b" stroke="#1b1b1b" stroke-width="4"/><line x1="370" y1="350" x2="300" y2="440" stroke="#1b1b1b" stroke-width="3"/><ellipse cx="370" cy="310" rx="38" ry="46" fill="#7fc4ff" stroke="#1b1b1b" stroke-width="4"/><line x1="300" y1="270" x2="300" y2="240" stroke="#1b1b1b" stroke-width="6" stroke-linecap="round" marker-end="url(#arr)"/><g filter="url(#shadow)"><rect x="210" y="440" width="180" height="120" fill="#c98a4b" stroke="#1b1b1b" stroke-width="6"/></g><path d="M210,440 L390,560 M390,440 L210,560" stroke="#8a5a3c" stroke-width="6"/><text x="300" y="515" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="34" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >2 GB</text><g transform="rotate(-8 110 530)"><g filter="url(#shadow)"><rect x="65.72" y="504" width="88.56" height="52" rx="8" fill="#d7b4ff" stroke="#1b1b1b" stroke-width="4"/></g><text x="110" y="537.92" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >.psd</text></g><g transform="rotate(8 495 520)"><g filter="url(#shadow)"><rect x="450.72" y="494" width="88.56" height="52" rx="8" fill="#7fe39f" stroke="#1b1b1b" stroke-width="4"/></g><text x="495" y="527.92" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >.mp3</text></g><polygon points="558.0,90.0 538.1,100.2 550.2,119.0 527.9,117.9 529.0,140.2 510.2,128.1 500.0,148.0 489.8,128.1 471.0,140.2 472.1,117.9 449.8,119.0 461.9,100.2 442.0,90.0 461.9,79.8 449.8,61.0 472.1,62.1 471.0,39.8 489.8,51.9 500.0,32.0 510.2,51.9 529.0,39.8 527.9,62.1 550.2,61.0 538.1,79.8" fill="#fff36b" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/><text x="500" y="99.1" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b1b1b" transform="rotate(-8 500 90)">LFS</text></g><rect x="10" y="10" width="580" height="580" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+</svg>

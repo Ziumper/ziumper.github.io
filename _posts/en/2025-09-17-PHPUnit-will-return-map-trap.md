@@ -4,9 +4,11 @@ title: "PHPUnit willReturnMap - PHP Review #4"
 date: 2025-09-17
 tags: php
 description: "🐛 PHPUnit, willReturnMap and default arguments – how to fall into a subtle trap 🪤"
-thumbnail: assets/img/posts/programmer-trap.png
+thumbnail: assets/img/posts/phpunit-will-return-map/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/phpunit-will-return-map/banner.svg" class="img-fluid rounded z-depth-1" alt="Illustration: a toothy crate in the woods with a map baited with null" zoomable=true %}
 
 **Description:**  
 A story about how a single little `null` cost me 30 minutes of debugging tests,  
@@ -75,6 +77,8 @@ A default `null` argument isn’t magically “guessed”.
 You need to explicitly put it in the array.
 
 ---
+
+{% include figure.liquid path="assets/img/posts/phpunit-will-return-map/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Three-panel comic: a mock robot gets a willReturnMap entry without the default argument, hands over a null bomb instead of a result, and after null is added to the map it hands over a present with the result" zoomable=true %}
 
 ## ✅ The Correct Solution
 

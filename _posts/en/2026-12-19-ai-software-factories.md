@@ -4,6 +4,7 @@ title: "Software factories: how software gets built with AI agents in 2026"
 date: 2026-12-19
 tags: ai agents llm devops software-engineering
 description: "What a “software factory” means in the age of AI agents, where the term “dark factory” comes from, which practices actually work (specs, ADRs, AGENTS.md, parallel agents, verification gates) and how to build a small factory of your own without a big budget."
+thumbnail: assets/img/posts/ai-software-factories/thumbnail.svg
 giscus_comments: true
 toc:
   sidebar: left

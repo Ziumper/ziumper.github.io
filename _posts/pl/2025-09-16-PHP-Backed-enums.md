@@ -4,9 +4,11 @@ title: "BackedEnum - Przegląd PHP #3"
 date: 2025-09-16
 tags: php
 description: "🏆 BackedEnums w PHP – czyli jak skończyłem z mapperami i pokochałem enumy ❤️"
-thumbnail: assets/img/posts/cookie-enum.png
+thumbnail: assets/img/posts/php-backed-enums/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/php-backed-enums/banner.svg" class="img-fluid rounded z-depth-1" alt="Ilustracja: talerz ciasteczek z etykietami NEW, DONE i WIP" zoomable=true %}
 
 Historia pewnego developera, który postanowił pożegnać się z niekończącymi się `const` i tablicami mapperów.  
 Przy okazji dowiesz się, czym są `BackedEnums`, jakie mają plusy i minusy, i czemu czasem lepiej sięgnąć po `enum-name` niż powielać wartości stringów.
@@ -84,6 +86,8 @@ Albo jeszcze lepiej – **tablice mapperów**, które trzeba było utrzymywać w
 (Tak, wszyscy wiemy, że to bolało.)
 
 ---
+
+{% include figure.liquid path="assets/img/posts/php-backed-enums/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w dwóch kadrach: przed enumami programista pilnuje mapperów w kontrolerze, Twigu i API; potem ma słoik enum Status z ciasteczkami NEW, WIP i DONE, a IDE podpowiada wartości" zoomable=true %}
 
 ## 🔄 Przed i po – czyli jak się pozbyłem mapperów
 

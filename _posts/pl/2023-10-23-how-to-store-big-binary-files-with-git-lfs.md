@@ -6,7 +6,10 @@ tags: git game-dev unity unreal-engine
 categories: tutorials
 description: Sprawdzony sposób na darmowy hosting plików przy pomocy adaptera LFS.
 giscus_comments: true
+thumbnail: assets/img/posts/git-lfs/thumbnail.svg
 ---
+
+{% include figure.liquid path="assets/img/posts/git-lfs/banner.svg" class="img-fluid rounded z-depth-1" alt="Ilustracja: balony wynoszą skrzynię 2 GB do chmury Google Drive" zoomable=true %}
 
 # Adapter transferu
 
@@ -59,6 +62,8 @@ git init
 
 Dodaj również link do serwera zdalnego. Można to zrobić teraz lub później.
 W przypadku GitLaba możesz skorzystać z prostego samouczka: [link do git](https://docs.gitlab.com/tutorials/learn_git/)
+
+{% include figure.liquid path="assets/img/posts/git-lfs/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w dwóch kadrach: robot nie mieści skrzyni 2 GB z plikiem Hero.psd w skrzynce repo; z Git LFS balony unoszą skrzynię do Google Drive, a do skrzynki trafia tylko wskaźnik oid sha256" zoomable=true %}
 
 # Konfiguracja lfs
 

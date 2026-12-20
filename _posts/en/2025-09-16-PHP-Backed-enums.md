@@ -4,9 +4,11 @@ title: "BackedEnum - PHP Review #3"
 date: 2025-09-16
 tags: php
 description: "🏆 BackedEnums in PHP – how I stopped worrying about mappers and learned to love enums ❤️"
-thumbnail: assets/img/posts/cookie-enum.png
+thumbnail: assets/img/posts/php-backed-enums/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/php-backed-enums/banner.svg" class="img-fluid rounded z-depth-1" alt="Illustration: a plate of cookies labelled NEW, DONE and WIP" zoomable=true %}
 
 The story of a developer who decided to say goodbye to endless `const` declarations and mapping arrays.  
 Along the way, you'll learn what `BackedEnums` are, their pros and cons, and why sometimes it's better to use `enum-name` than to duplicate string values.
@@ -84,6 +86,8 @@ Or even better – **mapping arrays**, which you had to maintain in three differ
 (Yeah, we all know that hurt.)
 
 ---
+
+{% include figure.liquid path="assets/img/posts/php-backed-enums/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Two-panel comic: before enums the developer looks after mappers in the controller, Twig and the API; afterwards there is an enum Status jar with NEW, WIP and DONE cookies and the IDE suggests the values" zoomable=true %}
 
 ## 🔄 Before & After – how I got rid of mappers
 

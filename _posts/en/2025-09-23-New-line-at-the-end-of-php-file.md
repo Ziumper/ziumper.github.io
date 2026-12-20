@@ -4,7 +4,7 @@ title: "🤓 Why do PHP developers love the empty line at the end of the file? P
 date: 2025-09-23
 tags: php
 description: "This post explains why developers add an empty line at the end of PHP and Twig files, presenting technical, historical, and humorous reasons for this practice. You'll learn how it affects compatibility, code readability, and helps avoid errors."
-thumbnail: assets/img/posts/cooking-butler.png
+thumbnail: assets/img/posts/newline-at-end-of-file/thumbnail.svg
 giscus_comments: true
 ---
 
@@ -12,6 +12,8 @@ giscus_comments: true
 
 Have you ever wondered why developers stubbornly add an empty line at the end of files?
 Is it some secret tradition? Or maybe a way to fight boredom? The answer is more technical, but there’s a bit of history and... a touch of absurdity! 😄
+
+{% include figure.liquid path="assets/img/posts/newline-at-end-of-file/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Three-panel comic: POSIX, a robot teacher, writes on the board that every file ends with a newline; without it cat glues two files together; with it the file gets a gold star and PSR-12 is happy" zoomable=true %}
 
 ## Technical reasons 🛠️
 

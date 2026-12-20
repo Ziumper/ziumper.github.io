@@ -4,9 +4,11 @@ title: "🧹 Jak usunąć przepisy z sekcji `extra` w composer.json"
 date: 2025-09-22
 tags: php composer symfony symfony-flex
 description: "Krótki przewodnik po sekcji `extra` w composer.json oraz usuwaniu przepisów Symfony."
-thumbnail: assets/img/posts/cyber-broom.png
+thumbnail: assets/img/posts/composer-recipes/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/composer-recipes/banner.svg" class="img-fluid rounded z-depth-1" alt="Ilustracja: miotły zamiatają przepisy docker i compose.yaml" zoomable=true %}
 
 Pracując nad projektami PHP, szczególnie tymi opartymi o Symfony,
 możesz natrafić na sekcję `extra` w pliku `composer.json`.
@@ -35,6 +37,8 @@ Używana jest przez wtyczki Composera, frameworki (np. Symfony), czy skrypty do 
   }
 }
 ```
+
+{% include figure.liquid path="assets/img/posts/composer-recipes/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w dwóch kadrach: robot kucharz Symfony Flex według przepisu z docker: true podaje niezamówiony talerz z Docker Compose; po zmianie na docker: false na talerzu jest tylko symfony/console" zoomable=true %}
 
 ## Do czego używałem sekcji `extra`?
 

@@ -4,10 +4,13 @@ title: "Bash od podstaw: skrypty powłoki, różnice między sh i bash oraz bezp
 date: 2026-12-19
 tags: bash shell linux devops deployment
 description: "Praktyczne wprowadzenie do pisania skryptów w bashu: składnia, cytowanie, obsługa błędów, różnice między sh, dash i bash oraz skrypt wdrożeniowy z blokadą, healthcheckiem i automatycznym rollbackiem."
+thumbnail: assets/img/posts/bash-scripting-basics/thumbnail.svg
 giscus_comments: true
 toc:
   sidebar: left
 ---
+
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/banner.svg" class="img-fluid rounded z-depth-1" alt="Ilustracja: terminal z ./deploy.sh i set -Eeuo pipefail oraz programista z robotem" zoomable=true %}
 
 Prędzej czy później każdy programista trafia na skrypt powłoki: `deploy.sh` w repozytorium,
 `entrypoint.sh` w obrazie Dockera, krok w pipeline CI, zadanie w cronie. Takie skrypty zwykle
@@ -104,6 +107,8 @@ składni w linii 4. W skrypcie wdrożeniowym taki błąd w warunku może po cich
 nie ta gałąź, co trzeba.
 
 Takie konstrukcje, które działają tylko w bashu, nazywa się **bashizmami** (ang. _bashisms_).
+
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/bashism-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w dwóch kadrach: skrypt z #!/bin/sh i [[ ]] na Ubuntu trafia do dasha, który nie zna [[ ]] i zwraca błąd not found; z #!/usr/bin/env bash ten sam skrypt działa" zoomable=true %}
 
 ### Bashizmy i ich odpowiedniki w POSIX sh
 
@@ -205,6 +210,8 @@ rm $file      # źle: próbuje usunąć "raport" i "roczny.txt"
 rm "$file"    # dobrze
 ```
 
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/quoting-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w dwóch kadrach: rm $file bez cudzysłowów tnie nazwę raport roczny.txt nożyczkami na dwa pliki; z rm '$file' w cudzysłowach nazwa zostaje w całości" zoomable=true %}
+
 Cudzysłowy podwójne rozwijają zmienne, pojedyncze nie:
 
 ```bash
@@ -260,6 +267,8 @@ fi
 mkdir -p build && echo "Katalog gotowy"   # wykonaj drugie, jeśli pierwsze się udało
 ping -c1 example.com || echo "Brak sieci"  # wykonaj drugie, jeśli pierwsze się NIE udało
 ```
+
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/exit-codes-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks: teleturniej echo $?, w którym polecenia true, false, grep -q i curl -f podnoszą tabliczki z kodami 0, 1, 1 i 22, a prowadzący przypomina, że 0 oznacza sukces" zoomable=true %}
 
 ## Warunki: `[ ]`, `[[ ]]` i `case`
 
@@ -394,6 +403,8 @@ cd /srv/app/releases/nowa-wersja   # katalog nie istnieje → błąd, ale lecimy
 rm -rf ./*                          # ...i kasujemy zawartość bieżącego katalogu
 ```
 
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/bash-strict-mode-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w dwóch kadrach: bez set -e robot po błędzie cd i tak uruchamia rm -rf ./* i kasuje pliki, a programista krzyczy; z set -Eeuo pipefail skrypt przerywa się po pierwszym błędzie, robot mówi stop, a programista oddycha z ulgą" zoomable=true %}
+
 Dlatego prawie każdy skrypt zaczynam od:
 
 ```bash
@@ -483,6 +494,8 @@ popularny wzorzec **release + symlink**:
     ├── 20261219113420
     └── 20261219113421
 ```
+
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/deploy-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w trzech kadrach: drugi robot czeka pod drzwiami zamkniętymi przez flock, robot lekarz robi healthcheck chorego serwera z kodem 503, a rollback przestawia drogowskaz current z powrotem na poprzednie wydanie" zoomable=true %}
 
 Każde wdrożenie trafia do nowego katalogu, a na końcu przełączamy dowiązanie `current`.
 Powrót do poprzedniej wersji to tylko przestawienie linku z powrotem.
@@ -752,6 +765,8 @@ ustaw go jawnie:
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 RUN curl -fsSL https://example.com/tool.tar.gz | tar -xz -C /usr/local/bin
 ```
+
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/alpine-entrypoint-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w dwóch kadrach: kontener Alpine z entrypoint.sh zaczynającym się od #!/bin/bash nie startuje, bo nie ma basha; z #!/bin/sh robot ash uruchamia serwer" zoomable=true %}
 
 ### GitHub Actions
 

@@ -4,9 +4,11 @@ title: "How to integrate GitHub Copilot to generate commit messages automaticall
 date: 2025-09-24
 tags: git github productivity copilot
 description: "This post explains how to use GitHub Copilot to generate commit messages automatically, improving productivity and ensuring clear commit history."
-thumbnail: assets/img/posts/copilot.png
+thumbnail: assets/img/posts/copilot-commit-messages/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/copilot-commit-messages/banner.svg" class="img-fluid rounded z-depth-1" alt="Illustration: a robot with a visor and a card with a generated commit message" zoomable=true %}
 
 The most important part of working in a team is communication. And one of the most important ways to communicate with your team is through commit messages.
 A good commit message should be clear, concise, and informative. It should describe what changes were made and why they were made.
@@ -35,6 +37,8 @@ commit better.
 ```
 
 This template provides guidelines for writing good commit messages and will help GitHub Copilot generate better commit messages.
+
+{% include figure.liquid path="assets/img/posts/copilot-commit-messages/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Two-panel comic: a confused developer looks at a git log full of fix, fix2 and asdf messages; the Copilot robot reads the instructions from .github and writes a clear commit message" zoomable=true %}
 
 ## Step 2: Use GitHub Copilot to generate commit messages
 

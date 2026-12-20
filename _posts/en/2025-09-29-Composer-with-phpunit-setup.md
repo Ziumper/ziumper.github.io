@@ -4,9 +4,11 @@ title: "Finally, well-written tests with a proper Composer loading structure"
 date: 2025-09-29
 tags: php composer phpunit
 description: "This post explains how to organize a Composer project with PHPUnit dependencies so your test cases are not loaded into the classmap, and shares the lessons I learned along the way."
-thumbnail: assets/img/posts/Logo-composer-transparent.png
+thumbnail: assets/img/posts/composer-autoload-dev/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/composer-autoload-dev/banner.svg" class="img-fluid rounded z-depth-1" alt="Illustration: a conductor leading the src/, tests/ and vendor/ notes" zoomable=true %}
 
 I stumbled and crawled on the ground with an improper setup in an old project I had to work on.
 And then I figured out how I should structure my class loading.
@@ -41,6 +43,8 @@ there must be a better way to solve that. Here is what I figured out:
   }
 }
 ```
+
+{% include figure.liquid path="assets/img/posts/composer-autoload-dev/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Two-panel comic: on the production stage the tests/ drummers play next to the src/ musicians; after moving them to autoload-dev they only play in the rehearsal room and the stage keeps src/ with --no-dev" zoomable=true %}
 
 During that time I ran into some really serious issues: I couldn't declare traits in my tests
 folder, and copy-pasting all that code was quite frustrating, so I moved on to the next version. Later I figured out

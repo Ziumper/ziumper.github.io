@@ -6,7 +6,10 @@ tags: git
 categories: tutorials
 description: Jak zacząć pracę z GIT-em. Podstawowy przewodnik po tym, czym jest git i jak używać go do kontroli wersji.
 giscus_comments: true
+thumbnail: assets/img/posts/how-to-start-with-git/thumbnail.svg
 ---
+
+{% include figure.liquid path="assets/img/posts/how-to-start-with-git/banner.svg" class="img-fluid rounded z-depth-1" alt="Ilustracja: drzewo commitów z gałęziami wyrastające po git init" zoomable=true %}
 
 Zastanawiałem się, co oznacza GIT. Oto co znalazłem:
 
@@ -86,6 +89,8 @@ git commit -m "Add hello there file"
 ```
 
 commit - to polecenie, które zapisuje migawkę "pudełka", które wcześniej dodaliśmy.
+
+{% include figure.liquid path="assets/img/posts/how-to-start-with-git/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w trzech kadrach: git init sadzi repozytorium w doniczce .git, git add wkłada hello.html do pudełka staging, a git commit robi zdjęcie pudełka jako commit 1a2b3c4" zoomable=true %}
 
 # Standardy wiadomości commitów
 

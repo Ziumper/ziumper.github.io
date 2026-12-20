@@ -5,7 +5,7 @@ date: 2025-10-09
 tags: n8n
 description: "Ostatnio miałem możliwość zabawy z hostowaną wersją n8n i chciałem podzielić się swoimi wrażeniami."
 giscus_comments: true
-thumbnail: assets/img/posts/n8n-tool.png
+thumbnail: assets/img/posts/n8n/thumbnail.svg
 ---
 
 ## Czym jest n8n?
@@ -22,6 +22,8 @@ Jego cechy charakterystyczne to:
 - pozwala na łączenie procesów w podprocesy
 - jeśli znasz [BPMN](https://www.bpmn.org/), szybko zrozumiesz zasadę działania
 - umożliwia pisanie kodu we wbudowanym edytorze przy użyciu JavaScript oraz Pythona
+
+{% include figure.liquid path="assets/img/posts/n8n/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w dwóch kadrach: programista o 23:59 ręcznie kopiuje wpisy z RSS do arkusza; z n8n węzły RSS, Code i Sheets robią to same, a programista śpi w hamaku" zoomable=true %}
 
 ## Charakter pracy z n8n
 

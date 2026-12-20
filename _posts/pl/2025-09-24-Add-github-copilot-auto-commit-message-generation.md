@@ -4,9 +4,11 @@ title: "Jak zintegrować GitHub Copilot do automatycznego generowania wiadomośc
 date: 2025-09-24
 tags: git github productivity copilot
 description: "Ten post wyjaśnia, jak używać GitHub Copilot do automatycznego generowania wiadomości commitów, zwiększając produktywność i zapewniając przejrzystą historię zmian."
-thumbnail: assets/img/posts/copilot.png
+thumbnail: assets/img/posts/copilot-commit-messages/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/copilot-commit-messages/banner.svg" class="img-fluid rounded z-depth-1" alt="Ilustracja: robot z wizjerem i kartka z wygenerowaną wiadomością commita" zoomable=true %}
 
 Najważniejszą częścią pracy w zespole jest komunikacja. Jednym z najważniejszych sposobów komunikacji z zespołem są wiadomości commitów.
 Dobra wiadomość commita powinna być jasna, zwięzła i informatywna. Powinna opisywać, jakie zmiany zostały wprowadzone i dlaczego.
@@ -35,6 +37,8 @@ commit better.
 ```
 
 Ten szablon zawiera wytyczne dotyczące pisania dobrych wiadomości commitów i pomoże GitHub Copilot generować lepsze wiadomości.
+
+{% include figure.liquid path="assets/img/posts/copilot-commit-messages/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w dwóch kadrach: zdezorientowany programista patrzy na git log pełen wiadomości fix, fix2 i asdf; robot Copilot czyta instrukcje z .github i pisze czytelną wiadomość commita" zoomable=true %}
 
 ## Krok 2: Użyj GitHub Copilot do generowania wiadomości commitów
 

@@ -5,9 +5,11 @@ date: 2025-03-06
 tags: game-dev godot tests
 categories: tutorials
 description: Testing error handling via the stub method in the GUT tool.
-thumbnail: assets/img/posts/gut_logo_256x256.png
+thumbnail: assets/img/posts/gdscript-gut/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/gdscript-gut/banner.svg" class="img-fluid rounded z-depth-1" alt="Illustration: a blue Godot-style head inside colourful arrows and a passing test" zoomable=true %}
 
 Testing is certainly not an easy task, especially when it comes to writing tests in game engines. However, we can take advantage of existing solutions. One such solution is [GUT](https://github.com/bitwes/Gut), which stands for Godot Unit Tests.
 
@@ -46,6 +48,8 @@ I had a few ideas on how it should look. Mainly:
 
 3. **Don't lump everything together**  
    Returning errors or objects could trigger an avalanche of error handling (see point 1). The simpler, the better—this makes it easier to work with in the future.
+
+{% include figure.liquid path="assets/img/posts/gdscript-gut/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Three-panel comic: the developer clicks Load game, load_data returns null and the game crashes while a null ghost appears; after changing it to return {} the GUT test passes" zoomable=true %}
 
 ## Solution
 

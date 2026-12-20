@@ -4,9 +4,11 @@ title: "Funkcje tablicowe: inicjalizacja tablicy przy pomocy [...] lub array()? 
 date: 2025-03-24
 tags: php
 description: "Czy deklarowanie tablicy za pomocą słowa array() idzie na śmietnik historii? Co ma wspólnego pieczenie placka z kompilacją kodu?"
-thumbnail: assets/img/posts/php-cake.png
+thumbnail: assets/img/posts/php-array-or-brackets/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/php-array-or-brackets/banner.svg" class="img-fluid rounded z-depth-1" alt="Ilustracja: placek z kratką i nawiasami [ ] na wierzchu" zoomable=true %}
 
 To kolejna część cyklu PHP review. Tym razem postanowiłem przyjrzeć się trochę bliżej funkcji deklarującej tablicę i temu, co się za nią tak naprawdę kryje.
 Z tego, co pamiętam, zapis `array()` był przez moich kolegów z pracy uznawany za przeżytek i nie powinno się go już używać.
@@ -117,6 +119,8 @@ w pliku [language_scanner.l](https://github.com/php/php-src/blob/master/Zend/zen
 }
 
 ```
+
+{% include figure.liquid path="assets/img/posts/php-array-or-brackets/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w trzech kadrach: robot kucharz piecze placek według przepisu array(), potem według przepisu [ ], a z pieca parsera oba wychodzą jako ten sam ZEND_AST_ARRAY" zoomable=true %}
 
 ## Jakie wnioski można wysunąć?
 

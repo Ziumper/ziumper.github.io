@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="copilot">
+<title>copilot</title>
+<defs>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="2.4" fill="#000" opacity="0.18"/>
+  </pattern>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+    <feOffset dx="5" dy="5" in="SourceAlpha" result="o"/>
+    <feFlood flood-color="#000" flood-opacity="0.85"/>
+    <feComposite in2="o" operator="in"/>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#1b1b1b"/>
+  </marker>
+</defs>
+<rect width="1200" height="620" fill="#fff"/>
+<clipPath id="P"><rect x="10" y="10" width="1180" height="600"/></clipPath><g clip-path="url(#P)"><rect x="10" y="10" width="1180" height="600" fill="#cff3ef"/><rect x="10" y="10" width="1180" height="600" fill="url(#dots)"/><g transform="translate(300,10)"><g transform="translate(300,330)"><rect x="-150" y="-170" width="300" height="230" rx="70" fill="#9aa3b5" stroke="#1b1b1b" stroke-width="6"/><rect x="-130" y="-110" width="260" height="70" rx="30" fill="#1e2230" stroke="#1b1b1b" stroke-width="5"/><rect x="-110" y="-95" width="220" height="14" rx="7" fill="#7fc4ff" opacity="0.9"/><circle cx="150" cy="-70" r="30" fill="#ff6b6b" stroke="#1b1b1b" stroke-width="5"/><circle cx="150" cy="-70" r="12" fill="#fff36b"/><path d="M-40,10 Q0,30 40,10" fill="none" stroke="#1b1b1b" stroke-width="5" stroke-linecap="round"/><rect x="-90" y="60" width="180" height="110" rx="20" fill="#9aa3b5" stroke="#1b1b1b" stroke-width="6"/></g><g transform="rotate(-4 300 480)"><g filter="url(#shadow)"><rect x="120" y="430" width="360" height="110" rx="8" fill="#fff" stroke="#1b1b1b" stroke-width="5"/></g><text x="140" y="470" font-family="monospace" font-size="20" font-weight="bold" text-anchor="start" fill="#2f7d32" >feat: add commit rules</text><text x="140" y="500" font-family="monospace" font-size="18" font-weight="bold" text-anchor="start" fill="#1b1b1b" >Explain what and why.</text><text x="140" y="525" font-family="monospace" font-size="16" font-weight="bold" text-anchor="start" fill="#6b4fd8" >✨ generated</text></g><polygon points="174.0,110.0 152.0,121.3 165.4,142.0 140.8,140.8 142.0,165.4 121.3,152.0 110.0,174.0 98.7,152.0 78.0,165.4 79.2,140.8 54.6,142.0 68.0,121.3 46.0,110.0 68.0,98.7 54.6,78.0 79.2,79.2 78.0,54.6 98.7,68.0 110.0,46.0 121.3,68.0 142.0,54.6 140.8,79.2 165.4,78.0 152.0,98.7" fill="#fff36b" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/><text x="110" y="121.9" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="34" font-weight="bold" text-anchor="middle" fill="#1b1b1b" transform="rotate(-10 110 110)">AI</text></g></g><rect x="10" y="10" width="1180" height="600" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+</svg>

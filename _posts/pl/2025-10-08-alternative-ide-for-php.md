@@ -4,11 +4,13 @@ title: "Alternatywne IDE dla PHP? Apache NetBeans, ale nie tylko!"
 date: 2025-10-08
 tags: php ide netbeans
 description: "Dlaczego nie PhpStorm? Dlaczego nie VIM albo Visual Studio Code? Od pewnego czasu szukałem dla siebie narzędzia, które nie byłoby przeładowane bajerami, a jednocześnie byłoby wystarczająco użyteczne i potężne, by ułatwiać codzienną pracę."
-thumbnail: https://netbeans.apache.org/_/images/apache-netbeans.svg
+thumbnail: assets/img/posts/netbeans/thumbnail.svg
 giscus_comments: true
 toc:
   sidebar: left
 ---
+
+{% include figure.liquid path="assets/img/posts/netbeans/banner.svg" class="img-fluid rounded z-depth-1" alt="Ilustracja: okno IDE, niebieska kostka i puzzel PHP" zoomable=true %}
 
 Ten post będzie trochę dłuższy, ponieważ chcę przedstawić bolączki i ścieżkę, jaką to IDE przeszło
 od starego oprogramowania do jego nowszej wersji. Chcę również skupić się na wadach oraz w pewnym sensie przedstawić,
@@ -75,6 +77,8 @@ W przypadku debugowania z Dockerem kod testowy możemy odpalić na Dockerze w na
 ```
 docker compose exec -e XDEBUG_MODE=debug -e XDEBUG_CONFIG="start_with_request=trigger idekey=netbeans client_host=host.docker.internal client_port=9003" myServiceInDocker vendor/bin/phpunit'
 ```
+
+{% include figure.liquid path="assets/img/posts/netbeans/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w dwóch kadrach: nawyk z PhpStorma, czyli Alt+Enter, w NetBeansie nic nie robi; Ctrl+Shift+I otwiera okno Fix All Imports z listą klas do zaimportowania" zoomable=true %}
 
 ### Pisanie kodu
 

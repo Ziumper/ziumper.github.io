@@ -4,7 +4,7 @@ title: "🤓 Dlaczego programiści PHP kochają pustą linię na końcu pliku? P
 date: 2025-09-23
 tags: php
 description: "Post wyjaśnia, dlaczego programiści dodają pustą linię na końcu plików PHP i Twig, przedstawiając techniczne, historyczne oraz humorystyczne powody tej praktyki. Dowiesz się, jak wpływa to na kompatybilność i czytelność kodu oraz jak pomaga unikać błędów."
-thumbnail: assets/img/posts/cooking-butler.png
+thumbnail: assets/img/posts/newline-at-end-of-file/thumbnail.svg
 giscus_comments: true
 ---
 
@@ -12,6 +12,8 @@ giscus_comments: true
 
 Czy kiedykolwiek zastanawiałeś się, dlaczego programiści z uporem maniaka dodają pustą linię na końcu plików?
 Czy to jakaś tajna tradycja? A może sposób na walkę z nudą? Odpowiedź jest bardziej techniczna, ale nie brakuje tu odrobiny historii i... odrobiny absurdu! 😄
+
+{% include figure.liquid path="assets/img/posts/newline-at-end-of-file/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w trzech kadrach: robot nauczyciel POSIX pisze na tablicy, że każdy plik kończy się znakiem nowej linii; bez niej cat skleja dwa pliki; z nią plik dostaje gwiazdkę i PSR-12 jest zadowolone" zoomable=true %}
 
 ## Powody techniczne 🛠️
 

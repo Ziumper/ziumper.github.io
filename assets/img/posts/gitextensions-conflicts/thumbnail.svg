@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="tug of war">
+<title>tug of war</title>
+<defs>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="2.4" fill="#000" opacity="0.18"/>
+  </pattern>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+    <feOffset dx="5" dy="5" in="SourceAlpha" result="o"/>
+    <feFlood flood-color="#000" flood-opacity="0.85"/>
+    <feComposite in2="o" operator="in"/>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#1b1b1b"/>
+  </marker>
+</defs>
+<rect width="600" height="600" fill="#fff"/>
+<clipPath id="P"><rect x="10" y="10" width="580" height="580"/></clipPath><g clip-path="url(#P)"><rect x="10" y="10" width="580" height="580" fill="#fff3c4"/><rect x="10" y="10" width="580" height="580" fill="url(#dots)"/><rect x="10" y="480" width="580" height="110" fill="#7cc35a" stroke="#1b1b1b" stroke-width="4"/><line x1="120" y1="400" x2="480" y2="400" stroke="#8a5a3c" stroke-width="12" stroke-linecap="round"/><g transform="translate(110,500) scale(0.95)" stroke-linejoin="round">
+<path d="M-40,-70 L-70,-52" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/><path d="M-40,-70 L-70,-52" stroke="#7fc4ff" stroke-width="7" stroke-linecap="round"/>
+<path d="M40,-70 L78,-62" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/><path d="M40,-70 L78,-62" stroke="#7fc4ff" stroke-width="7" stroke-linecap="round"/>
+<rect x="-26" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="10" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="-42" y="-84" width="84" height="68" rx="10" fill="#7fc4ff" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="-20" y="-70" width="40" height="26" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-8" cy="-57" r="4" fill="#ff3b3b"/><circle cx="6" cy="-57" r="4" fill="#3bd16f"/>
+<line x1="0" y1="-160" x2="0" y2="-178" stroke="#1b1b1b" stroke-width="4"/>
+<circle cx="0" cy="-182" r="7" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="-40" y="-160" width="80" height="70" rx="16" fill="#7fc4ff" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="-48" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="38" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-17" cy="-128" r="5" fill="#1b1b1b"/><circle cx="17" cy="-128" r="5" fill="#1b1b1b"/>
+<ellipse cx="0" cy="-104" rx="7" ry="8" fill="#1b1b1b"/></g><g transform="translate(490,500) scale(0.95)" stroke-linejoin="round">
+<path d="M-40,-70 L-70,-52" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/><path d="M-40,-70 L-70,-52" stroke="#ff8fab" stroke-width="7" stroke-linecap="round"/>
+<path d="M40,-70 L78,-62" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/><path d="M40,-70 L78,-62" stroke="#ff8fab" stroke-width="7" stroke-linecap="round"/>
+<rect x="-26" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="10" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="-42" y="-84" width="84" height="68" rx="10" fill="#ff8fab" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="-20" y="-70" width="40" height="26" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-8" cy="-57" r="4" fill="#ff3b3b"/><circle cx="6" cy="-57" r="4" fill="#3bd16f"/>
+<line x1="0" y1="-160" x2="0" y2="-178" stroke="#1b1b1b" stroke-width="4"/>
+<circle cx="0" cy="-182" r="7" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="-40" y="-160" width="80" height="70" rx="16" fill="#ff8fab" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="-48" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="38" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-17" cy="-128" r="5" fill="#1b1b1b"/><circle cx="17" cy="-128" r="5" fill="#1b1b1b"/>
+<ellipse cx="0" cy="-104" rx="7" ry="8" fill="#1b1b1b"/></g><g transform="rotate(-6 300 330)"><g filter="url(#shadow)"><rect x="220" y="280" width="160" height="120" fill="#fff" stroke="#1b1b1b" stroke-width="5"/></g><text x="300" y="318" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >hello.html</text><text x="300" y="350" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle" fill="#d63031" >&lt;&lt;&lt;&lt;&lt;&lt;&lt;</text><text x="300" y="380" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle" fill="#2f7d32" >&gt;&gt;&gt;&gt;&gt;&gt;&gt;</text></g><g transform="rotate(-6 130 120)"><g filter="url(#shadow)"><rect x="64.64" y="94" width="130.72" height="52" rx="8" fill="#7fc4ff" stroke="#1b1b1b" stroke-width="4"/></g><text x="130" y="129.36" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >master</text></g><g transform="rotate(6 470 120)"><g filter="url(#shadow)"><rect x="396.58" y="94" width="146.84" height="52" rx="8" fill="#ff8fab" stroke="#1b1b1b" stroke-width="4"/></g><text x="470" y="129.36" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >develop</text></g><polygon points="374.0,170.0 348.6,183.0 364.1,207.0 335.6,205.6 337.0,234.1 313.0,218.6 300.0,244.0 287.0,218.6 263.0,234.1 264.4,205.6 235.9,207.0 251.4,183.0 226.0,170.0 251.4,157.0 235.9,133.0 264.4,134.4 263.0,105.9 287.0,121.4 300.0,96.0 313.0,121.4 337.0,105.9 335.6,134.4 364.1,133.0 348.6,157.0" fill="#fff36b" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/><text x="300" y="177.0" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="20" font-weight="bold" text-anchor="middle" fill="#1b1b1b" transform="rotate(-8 300 170)">CONFLICT</text></g><rect x="10" y="10" width="580" height="580" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+</svg>

@@ -4,9 +4,11 @@ title: "🧐 Floats and the Mystery of -0.0 - PHP Review #5"
 date: 2025-09-18
 tags: php
 description: "Did you know that PHP has negative zero? This post is a journey through the world of negative zeros, division by infinity, and why in your code you can still safely write `== 0.0`."
-thumbnail: assets/img/posts/zero-dungeon.png
+thumbnail: assets/img/posts/floats-negative-zero/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/floats-negative-zero/banner.svg" class="img-fluid rounded z-depth-1" alt="Illustration: a dark dungeon gate with a glowing -0.0 sign" zoomable=true %}
 
 Yes, really. `-0.0` and `0.0` are two different byte representations according to the [IEEE 754 standard](https://en.wikipedia.org/wiki/IEEE_754) – but in practice… PHP treats them as the same.
 
@@ -56,14 +58,22 @@ var_dump(0.0 === -0.0);  // true
 
 ✅ PHP treats these two values as equal both with loose (`==`) and strict (`===`) comparison.
 
-But watch this:
+But watch out: since PHP 8, regular division by zero (`/`) throws a `DivisionByZeroError`, whatever the sign of the zero:
 
 ```php
-var_dump(1 / 0.0);  // float(INF)
-var_dump(1 / -0.0); // float(-INF)
+var_dump(1 / 0.0);  // DivisionByZeroError: Division by zero
+var_dump(1 / -0.0); // DivisionByZeroError: Division by zero
 ```
 
-➡️ The difference shows up when dividing – the sign of zero affects the result (`+∞` vs `-∞`).
+The difference only shows up with [`fdiv()`](https://www.php.net/manual/en/function.fdiv.php), which divides according to IEEE 754
+and returns infinity instead of throwing:
+
+```php
+var_dump(fdiv(1, 0.0));  // float(INF)
+var_dump(fdiv(1, -0.0)); // float(-INF)
+```
+
+➡️ With `fdiv()` the difference shows up – the sign of zero affects the result (`+∞` vs `-∞`).
 
 ---
 
@@ -84,20 +94,22 @@ Epsilon (`1e-8`) is not needed here, because I don’t have rounding errors at t
 
 ---
 
+{% include figure.liquid path="assets/img/posts/floats-negative-zero/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Two-panel comic: the 0.0 and -0.0 doors look the same and === returns true; opened with fdiv, the first leads to plus infinity and the second to a dark minus infinity that the developer falls into" zoomable=true %}
+
 ## 🛠 Bonus: How to Detect -0.0 (For the Nerds)
 
 If for some reason you **must know** whether it's -0.0, here's the trick:
 
 ```php
 function isNegativeZero(float $x): bool {
-    return $x === 0.0 && 1 / $x === -INF;
+    return $x === 0.0 && fdiv(1, $x) === -INF;
 }
 
 var_dump(isNegativeZero(0.0));  // false
 var_dump(isNegativeZero(-0.0)); // true
 ```
 
-Yes, you actually divide by zero to detect it. 🧪
+Yes, you actually divide by zero to detect it. 🧪 Only with `fdiv()`, though: a plain `1 / $x` would throw a `DivisionByZeroError`.
 
 ---
 
@@ -106,7 +118,8 @@ Yes, you actually divide by zero to detect it. 🧪
 - Yes, -0.0 and 0.0 are different bytes.
 - PHP treats them as equal (`==`, `===`).
 - You can safely write `== 0.0` in comparisons.
-- Only division by 0.0 vs -0.0 returns different infinities (INF vs -INF) – so when dividing, you may want to use `abs()`.
+- Regular division (`/`) by 0.0 or -0.0 throws a `DivisionByZeroError`, so check that the divisor is not zero before dividing.
+- Only `fdiv()` returns different infinities (INF vs -INF) – if you use it and the sign does not matter, you may want to use `abs()`.
 
 ---
 

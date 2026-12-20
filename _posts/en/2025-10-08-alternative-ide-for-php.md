@@ -4,11 +4,13 @@ title: "Alternative IDE for PHP? Apache NetBeans, but not only!"
 date: 2025-10-08
 tags: php ide netbeans
 description: "Why not PhpStorm? Why not VIM or Visual Studio Code? For some time, I have been searching for a tool that is not overloaded with features, yet is sufficiently useful and powerful to facilitate daily work."
-thumbnail: https://netbeans.apache.org/_/images/apache-netbeans.svg
+thumbnail: assets/img/posts/netbeans/thumbnail.svg
 giscus_comments: true
 toc:
   sidebar: left
 ---
+
+{% include figure.liquid path="assets/img/posts/netbeans/banner.svg" class="img-fluid rounded z-depth-1" alt="Illustration: an IDE window, a blue cube and a PHP puzzle piece" zoomable=true %}
 
 This post will be a bit longer because I want to present the challenges and the journey this IDE has taken from its old software to its newer version. I also want to focus on its drawbacks and, in a sense, show what working in Apache NetBeans looks like today. When did I come across it? Why did I start using it only recently, and why does it seem that this IDE is making a comeback? I will also try to present how to configure the IDE and my first impressions.
 
@@ -67,6 +69,8 @@ In the case of debugging with Docker, we can run the test code on Docker as foll
 ```
 docker compose exec -e XDEBUG_MODE=debug -e XDEBUG_CONFIG="start_with_request=trigger idekey=netbeans client_host=host.docker.internal client_port=9003" myServiceInDocker vendor/bin/phpunit'
 ```
+
+{% include figure.liquid path="assets/img/posts/netbeans/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Two-panel comic: the PhpStorm habit of Alt+Enter does nothing in NetBeans; Ctrl+Shift+I opens the Fix All Imports dialog with a list of classes to import" zoomable=true %}
 
 ### Writing Code
 

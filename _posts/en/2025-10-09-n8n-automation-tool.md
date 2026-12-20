@@ -5,7 +5,7 @@ date: 2025-10-09
 tags: n8n
 description: "Recently, I had the opportunity to play with the hosted version of n8n and wanted to share my impressions."
 giscus_comments: true
-thumbnail: assets/img/posts/n8n-tool.png
+thumbnail: assets/img/posts/n8n/thumbnail.svg
 ---
 
 ## What is n8n?
@@ -22,6 +22,8 @@ Its key features include:
 - allows you to combine processes into sub-processes
 - if you know [BPMN](https://www.bpmn.org/), you'll quickly understand how it works
 - enables you to write code in the built-in editor using JavaScript and Python
+
+{% include figure.liquid path="assets/img/posts/n8n/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Two-panel comic: at 23:59 the developer copies RSS entries into a spreadsheet by hand; with n8n the RSS, Code and Sheets nodes do it on their own while the developer sleeps in a hammock" zoomable=true %}
 
 ## Working with n8n
 

@@ -4,9 +4,11 @@ title: "PHPUnit willReturnMap - Przegląd PHP #4"
 date: 2025-09-17
 tags: php
 description: "🐛 PHPUnit, willReturnMap i domyślne argumenty – czyli jak wpaść w subtelną pułapkę 🪤"
-thumbnail: assets/img/posts/programmer-trap.png
+thumbnail: assets/img/posts/phpunit-will-return-map/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/phpunit-will-return-map/banner.svg" class="img-fluid rounded z-depth-1" alt="Ilustracja: skrzynia z zębami w lesie i mapa z przynętą null" zoomable=true %}
 
 Historia o tym, jak przez jeden mały `null` straciłem 30 minut życia na debugowanie testów,  
 a potem znalazłem prawdę w dokumentacji… która milczy na ten temat. 🙃
@@ -74,6 +76,8 @@ Domyślny argument `null` nie jest w magiczny sposób "zgadywany".
 Trzeba go tam podać jawnie w tablicy.
 
 ---
+
+{% include figure.liquid path="assets/img/posts/phpunit-will-return-map/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w trzech kadrach: robot-mock dostaje mapę willReturnMap bez domyślnego argumentu, zamiast wyniku wręcza bombę null, a po dopisaniu null do mapy daje prezent z wynikiem" zoomable=true %}
 
 ## ✅ Poprawne rozwiązanie
 

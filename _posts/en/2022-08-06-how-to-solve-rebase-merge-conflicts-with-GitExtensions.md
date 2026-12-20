@@ -6,6 +6,7 @@ tags: git
 categories: tutorials
 description: Resolving issues with merge conflicts.
 giscus_comments: true
+thumbnail: assets/img/posts/gitextensions-conflicts/thumbnail.svg
 ---
 
 Have you ever wondered how to merge your changes easily without destroying the entire project?
@@ -22,6 +23,8 @@ First, you should install and configure [GitExtensions](https://git-extensions-d
 </div>
 
 It contains one hello.html file with the same line edited on both branches, so git does not know which line it should take when a [conflict](https://www.atlassian.com/git/tutorials/using-branches/merge-conflicts) happens.
+
+{% include figure.liquid path="assets/img/posts/gitextensions-conflicts/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Three-panel comic: the master and develop branches change the same line in hello.html, two robots pull the file and a conflict breaks out, and in kdiff3 versions A, B and C merge into one file and the rebase continues" zoomable=true %}
 
 ## How to rebase?
 

@@ -5,7 +5,10 @@ date: 2025-10-07
 tags: php
 description: "Jak trailing comma (,) w PHP ułatwia życie programisty przy pracy z argumentami funkcji i konstruktorów."
 giscus_comments: true
+thumbnail: assets/img/posts/trailing-comma/thumbnail.svg
 ---
+
+{% include figure.liquid path="assets/img/posts/trailing-comma/banner.svg" class="img-fluid rounded z-depth-1" alt="Ilustracja: uśmiechnięty przecinek i pociąg wagonów $name, $age i $email" zoomable=true %}
 
 Czy zdarzyło Ci się kiedyś dodać nowy argument do funkcji lub konstruktora w PHP i zapomnieć o przecinku na końcu poprzedniej linii? To częsty błąd, który może prowadzić do niepotrzebnych poprawek i frustracji.
 
@@ -37,6 +40,8 @@ class User {
     }
 }
 ```
+
+{% include figure.liquid path="assets/img/posts/trailing-comma/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w dwóch kadrach: wagon $age nie ma sprzęgu-przecinka, więc nowy wagon $email wykoleja się z błędem Parse error; gdy każdy wagon ma przecinek, nowy dołącza się jedną linią w diffie" zoomable=true %}
 
 ### ✅ Przykład z trailing comma
 

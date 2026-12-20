@@ -4,9 +4,11 @@ title: "Array Functions: ['array_filter', 'array_merge'] - PHP Review #1"
 date: 2025-03-12
 tags: php
 description: A review of the most commonly used PHP functions for working with arrays. When and how to use them optimally.
-thumbnail: assets/img/posts/new-php-logo.png
+thumbnail: assets/img/posts/php-array-filter/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/php-array-filter/banner.svg" class="img-fluid rounded z-depth-1" alt="Illustration: an array_filter funnel under the PHP logo, with null values dropping out" zoomable=true %}
 
 Kicking off a series where I dive into the most useful PHP functions and how to make the most of them.
 Nothing like a solid cheat sheet before an interview! This series is fueled by the fact that PHP has been going through some serious
@@ -24,6 +26,8 @@ Every junior dev knows how to _use_ these functions, so I decided to dig deeper 
 - [Rector](https://github.com/rectorphp/rector) – My go-to tool for modernizing old PHP code. I bet it's packed with good examples of array functions in action.
 
 ---
+
+{% include figure.liquid path="assets/img/posts/php-array-filter/comic-en.svg" class="img-fluid rounded z-depth-1" alt="Comic: a factory belt carrying the values 1, null, 7 and null; an array_filter machine with a static function lets only 1 and 7 through while the nulls drop into a bin" zoomable=true %}
 
 ## Example with array_filter
 

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="dungeon">
+<title>dungeon</title>
+<defs>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="2.4" fill="#000" opacity="0.18"/>
+  </pattern>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+    <feOffset dx="5" dy="5" in="SourceAlpha" result="o"/>
+    <feFlood flood-color="#000" flood-opacity="0.85"/>
+    <feComposite in2="o" operator="in"/>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#1b1b1b"/>
+  </marker>
+</defs>
+<rect width="600" height="600" fill="#fff"/>
+<clipPath id="P"><rect x="10" y="10" width="580" height="580"/></clipPath><g clip-path="url(#P)"><rect x="10" y="10" width="580" height="580" fill="#1a2230"/><rect x="10" y="10" width="580" height="580" fill="url(#dots)"/><rect x="60" y="60" width="40" height="530" fill="#2f3a4a" stroke="#1b1b1b" stroke-width="4"/><rect x="520" y="60" width="40" height="530" fill="#2f3a4a" stroke="#1b1b1b" stroke-width="4"/><path d="M170,590 L170,260 Q300,150 430,260 L430,590 Z" fill="#3a4658" stroke="#1b1b1b" stroke-width="6"/><path d="M205,590 L205,280 Q300,195 395,280 L395,590 Z" fill="#0b0f16" stroke="#1b1b1b" stroke-width="4"/><ellipse cx="300" cy="150" rx="120" ry="60" fill="#fff36b" opacity="0.25"/><text x="300" y="170" font-family="monospace" font-size="64" font-weight="bold" text-anchor="middle" fill="#fff36b" >-0.0</text><g transform="translate(300,585) scale(0.9)" stroke-linejoin="round">
+<path d="M-30,-82 L-56,-128" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/><path d="M-30,-82 L-56,-128" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/><path d="M30,-82 L56,-128" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/><path d="M30,-82 L56,-128" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/><circle cx="-56" cy="-128" r="9" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="3"/><circle cx="56" cy="-128" r="9" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="-24" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="6" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+<path d="M-32,-90 Q0,-100 32,-90 L28,-26 L-28,-26 Z" fill="#ff7a45" stroke="#1b1b1b" stroke-width="4"/>
+<circle cx="0" cy="-138" r="34" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="4"/>
+<path d="M-34,-140 Q-36,-178 0,-176 Q36,-178 34,-140 Q22,-160 0,-156 Q-20,-160 -34,-140 Z" fill="#5a3a22" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-13" cy="-138" r="4.5" fill="#1b1b1b"/><circle cx="13" cy="-138" r="4.5" fill="#1b1b1b"/>
+<ellipse cx="0" cy="-114" rx="10" ry="13" fill="#1b1b1b"/><ellipse cx="0" cy="-108" rx="6" ry="4" fill="#ff6b6b"/></g><g transform="rotate(6 470 520)"><g filter="url(#shadow)"><rect x="384.8" y="494" width="170.4" height="52" rx="8" fill="#ff6b6b" stroke="#1b1b1b" stroke-width="4"/></g><text x="470" y="527.2" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="20" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >fdiv → -INF</text></g></g><rect x="10" y="10" width="580" height="580" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+</svg>

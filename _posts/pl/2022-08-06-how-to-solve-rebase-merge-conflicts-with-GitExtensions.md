@@ -6,6 +6,7 @@ tags: git
 categories: tutorials
 description: Rozwiązywanie konfliktów przy rebase i merge.
 giscus_comments: true
+thumbnail: assets/img/posts/gitextensions-conflicts/thumbnail.svg
 ---
 
 Czy kiedykolwiek zastanawiałeś się, jak łatwo połączyć swoje zmiany bez niszczenia całego projektu? Oto szybki i prosty przewodnik. Zaczynamy!
@@ -21,6 +22,8 @@ Po pierwsze, powinieneś zainstalować i skonfigurować [GitExtensions](https://
 </div>
 
 Zawiera plik hello.html, w którym na obu gałęziach edytowano ten sam wiersz, więc git nie wie, który wiersz powinien zostać użyty, gdy wystąpi [konflikt](https://www.atlassian.com/git/tutorials/using-branches/merge-conflicts).
+
+{% include figure.liquid path="assets/img/posts/gitextensions-conflicts/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w trzech kadrach: gałęzie master i develop zmieniają tę samą linię w hello.html, dwa roboty przeciągają plik i wybucha konflikt, a w kdiff3 wersje A, B i C łączą się w jeden plik i rebase idzie dalej" zoomable=true %}
 
 ## Jak zrobić rebase?
 

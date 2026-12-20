@@ -4,10 +4,13 @@ title: "Bash from scratch: shell scripts, sh vs bash, and safe deployments"
 date: 2026-12-19
 tags: bash shell linux devops deployment
 description: "A practical introduction to bash scripting: syntax, quoting, error handling, the differences between sh, dash and bash, and a deployment script with locking, a health check and automatic rollback."
+thumbnail: assets/img/posts/bash-scripting-basics/thumbnail.svg
 giscus_comments: true
 toc:
   sidebar: left
 ---
+
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/banner.svg" class="img-fluid rounded z-depth-1" alt="Illustration: a terminal running ./deploy.sh with set -Eeuo pipefail, a developer and a robot" zoomable=true %}
 
 Sooner or later every developer runs into a shell script: a `deploy.sh` in the repository,
 an `entrypoint.sh` in a Docker image, a CI pipeline step, a cron job. Those scripts usually
@@ -104,6 +107,8 @@ error on line 4 stopped it. In a deployment script an error like that in a condi
 make the wrong branch run.
 
 Constructs that only work in bash are called **bashisms**.
+
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/bashism-en.svg" class="img-fluid rounded z-depth-1" alt="Two-panel comic: a script with #!/bin/sh and [[ ]] on Ubuntu runs in dash, which does not know [[ ]] and fails with not found; with #!/usr/bin/env bash the same script works" zoomable=true %}
 
 ### Bashisms and their POSIX sh equivalents
 
@@ -204,6 +209,8 @@ rm $file      # wrong: tries to remove "annual" and "report.txt"
 rm "$file"    # right
 ```
 
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/quoting-en.svg" class="img-fluid rounded z-depth-1" alt="Two-panel comic: rm $file without quotes cuts the name annual report.txt in two with scissors; with the quoted rm '$file' the name stays in one piece" zoomable=true %}
+
 Double quotes expand variables, single quotes don't:
 
 ```bash
@@ -259,6 +266,8 @@ fi
 mkdir -p build && echo "Directory ready"   # run the second if the first succeeded
 ping -c1 example.com || echo "No network"  # run the second if the first FAILED
 ```
+
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/exit-codes-en.svg" class="img-fluid rounded z-depth-1" alt="Comic: an echo $? quiz show where the true, false, grep -q and curl -f commands hold up cards with exit codes 0, 1, 1 and 22, and the host reminds everyone that 0 means success" zoomable=true %}
 
 ## Conditions: `[ ]`, `[[ ]]` and `case`
 
@@ -393,6 +402,8 @@ cd /srv/app/releases/new-version   # directory doesn't exist → error, but we k
 rm -rf ./*                          # ...and wipe the current directory
 ```
 
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/bash-strict-mode-en.svg" class="img-fluid rounded z-depth-1" alt="Two-panel comic: without set -e the robot keeps going after a failed cd and runs rm -rf ./*, deleting files while the developer screams; with set -Eeuo pipefail the script stops at the first error, the robot says stop and the developer is relieved" zoomable=true %}
+
 That's why almost every script I write starts with:
 
 ```bash
@@ -483,6 +494,8 @@ the popular **release + symlink** pattern:
     ├── 20261219113420
     └── 20261219113421
 ```
+
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/deploy-en.svg" class="img-fluid rounded z-depth-1" alt="Three-panel comic: a second robot waits at a door locked by flock, a doctor robot health-checks a sick server returning 503, and the rollback turns the current signpost back to the previous release" zoomable=true %}
 
 Every deployment goes into a new directory, and at the end we switch the `current` link.
 Going back to the previous version is just pointing the link back.
@@ -752,6 +765,8 @@ set it explicitly:
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 RUN curl -fsSL https://example.com/tool.tar.gz | tar -xz -C /usr/local/bin
 ```
+
+{% include figure.liquid path="assets/img/posts/bash-scripting-basics/alpine-entrypoint-en.svg" class="img-fluid rounded z-depth-1" alt="Two-panel comic: an Alpine container with an entrypoint.sh starting with #!/bin/bash fails because there is no bash; with #!/bin/sh the ash robot starts the server" zoomable=true %}
 
 ### GitHub Actions
 

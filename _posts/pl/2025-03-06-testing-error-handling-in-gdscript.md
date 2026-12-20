@@ -5,9 +5,11 @@ date: 2025-03-06
 tags: game-dev godot tests
 categories: tutorials
 description: Testowanie obsługi błędów przy pomocy GUT i metody stub w GDScript.
-thumbnail: assets/img/posts/gut_logo_256x256.png
+thumbnail: assets/img/posts/gdscript-gut/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/gdscript-gut/banner.svg" class="img-fluid rounded z-depth-1" alt="Ilustracja: niebieska głowa w stylu Godota w kolorowych strzałkach i zaliczony test" zoomable=true %}
 
 Testowanie to z pewnością niełatwe zadanie, zwłaszcza jeżeli chodzi o pisanie testów
 w silnikach gier. Jednakże, można się posiłkować już istniejącymi rozwiązaniami. Jednym z nich jest
@@ -55,6 +57,8 @@ Miałem w głowie kilka pomysłów, jak to powinno wyglądać. Przede wszystkim:
 3. Nie wrzucaj wszystkiego do jednego worka.
    Zwracanie błędów lub obiektu mogłoby wywołać lawinę obsługi błędów (patrz punkt 1).
    Im prościej, tym lepiej – dzięki temu łatwiej będzie mi pracować nad tym w przyszłości.
+
+{% include figure.liquid path="assets/img/posts/gdscript-gut/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w trzech kadrach: programista klika Wczytaj grę, load_data zwraca null i gra się wywala, a duch null straszy; po zmianie na return {} test GUT przechodzi" zoomable=true %}
 
 ## Rozwiązanie
 

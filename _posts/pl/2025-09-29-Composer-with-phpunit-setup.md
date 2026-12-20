@@ -4,9 +4,11 @@ title: "W końcu dobrze napisane testy z odpowiednią strukturą ładowania Comp
 date: 2025-09-29
 tags: php composer phpunit
 description: "Ten wpis wyjaśnia, jak zorganizować projekt oparty na Composerze z zależnościami PHPUnit, aby nie ładować przypadków testowych do classmapy, oraz opisuje wnioski, które wyciągnąłem w trakcie pracy."
-thumbnail: assets/img/posts/Logo-composer-transparent.png
+thumbnail: assets/img/posts/composer-autoload-dev/thumbnail.svg
 giscus_comments: true
 ---
+
+{% include figure.liquid path="assets/img/posts/composer-autoload-dev/banner.svg" class="img-fluid rounded z-depth-1" alt="Ilustracja: dyrygent prowadzi nuty src/, tests/ i vendor/" zoomable=true %}
 
 Potykałem się, czołgałem po ziemi, mając źle skonfigurowany projekt, nad którym powinienem był pracować.
 I wtedy zrozumiałem, jak powinienem uporządkować sposób ładowania klas.
@@ -41,6 +43,8 @@ musi być na to lepszy sposób. I oto co odkryłem:
   }
 }
 ```
+
+{% include figure.liquid path="assets/img/posts/composer-autoload-dev/comic-pl.svg" class="img-fluid rounded z-depth-1" alt="Komiks w dwóch kadrach: na scenie produkcji obok muzyków src/ grają też perkusiści tests/; po przeniesieniu ich do autoload-dev grają tylko w sali prób, a na scenie zostaje src/ z opcją --no-dev" zoomable=true %}
 
 W międzyczasie napotkałem kilka poważnych problemów — nie mogłem zadeklarować traitów w folderze testów,
 a kopiowanie i wklejanie całego tego kodu było bardzo frustrujące. W końcu przeszedłem do kolejnej wersji. Nie była ona idealna,
