@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="enum cookies">
+<title>enum cookies</title>
+<defs>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="2.4" fill="#000" opacity="0.18"/>
+  </pattern>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+    <feOffset dx="5" dy="5" in="SourceAlpha" result="o"/>
+    <feFlood flood-color="#000" flood-opacity="0.85"/>
+    <feComposite in2="o" operator="in"/>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#1b1b1b"/>
+  </marker>
+</defs>
+<rect width="1200" height="620" fill="#fff"/>
+<clipPath id="P"><rect x="10" y="10" width="1180" height="600"/></clipPath><g clip-path="url(#P)"><rect x="10" y="10" width="1180" height="600" fill="#ffe9b0"/><rect x="10" y="10" width="1180" height="600" fill="url(#dots)"/><g transform="translate(300,10)"><ellipse cx="300" cy="430" rx="250" ry="90" fill="#fff" stroke="#1b1b1b" stroke-width="5"/><ellipse cx="300" cy="420" rx="215" ry="70" fill="#e8f4ff" stroke="#1b1b1b" stroke-width="3"/><circle cx="185" cy="400" r="62" fill="#e9b872" stroke="#1b1b1b" stroke-width="5"/><ellipse cx="157" cy="378" rx="7" ry="5" fill="#5a3a22"/><ellipse cx="209" cy="370" rx="7" ry="5" fill="#5a3a22"/><ellipse cx="175" cy="426" rx="7" ry="5" fill="#5a3a22"/><ellipse cx="215" cy="418" rx="7" ry="5" fill="#5a3a22"/><ellipse cx="149" cy="408" rx="7" ry="5" fill="#5a3a22"/><rect x="141" y="385" width="88" height="30" rx="6" fill="#d7b4ff" stroke="#1b1b1b" stroke-width="3"/><text x="185" y="407" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >NEW</text><circle cx="300" cy="445" r="62" fill="#e9b872" stroke="#1b1b1b" stroke-width="5"/><ellipse cx="272" cy="423" rx="7" ry="5" fill="#5a3a22"/><ellipse cx="324" cy="415" rx="7" ry="5" fill="#5a3a22"/><ellipse cx="290" cy="471" rx="7" ry="5" fill="#5a3a22"/><ellipse cx="330" cy="463" rx="7" ry="5" fill="#5a3a22"/><ellipse cx="264" cy="453" rx="7" ry="5" fill="#5a3a22"/><rect x="256" y="430" width="88" height="30" rx="6" fill="#d7b4ff" stroke="#1b1b1b" stroke-width="3"/><text x="300" y="452" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >DONE</text><circle cx="415" cy="400" r="62" fill="#e9b872" stroke="#1b1b1b" stroke-width="5"/><ellipse cx="387" cy="378" rx="7" ry="5" fill="#5a3a22"/><ellipse cx="439" cy="370" rx="7" ry="5" fill="#5a3a22"/><ellipse cx="405" cy="426" rx="7" ry="5" fill="#5a3a22"/><ellipse cx="445" cy="418" rx="7" ry="5" fill="#5a3a22"/><ellipse cx="379" cy="408" rx="7" ry="5" fill="#5a3a22"/><rect x="371" y="385" width="88" height="30" rx="6" fill="#d7b4ff" stroke="#1b1b1b" stroke-width="3"/><text x="415" y="407" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >WIP</text><g filter="url(#shadow)"><rect x="110" y="70" width="380" height="150" rx="12" fill="#ffd6e3" stroke="#1b1b1b" stroke-width="5"/></g><text x="300" y="115" font-family="monospace" font-size="24" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >enum Cookie: string</text><text x="300" y="155" font-family="monospace" font-size="20" font-weight="bold" text-anchor="middle" fill="#2f7d32" >case NEW = 'new';</text><text x="300" y="190" font-family="monospace" font-size="20" font-weight="bold" text-anchor="middle" fill="#2f7d32" >case DONE = 'done';</text></g></g><rect x="10" y="10" width="1180" height="600" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+</svg>

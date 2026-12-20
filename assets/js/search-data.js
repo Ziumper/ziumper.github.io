@@ -48,7 +48,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-bash-from-scratch-shell-scripts-sh-vs-bash-and-safe-deployments",
+        },{id: "post-which-architecture-to-choose-crud-a-modular-monolith-module-and-a-complex-domain",
+        
+          title: "Which architecture to choose? CRUD, a modular monolith module and a complex domain...",
+        
+        description: "An overview of software architectures (layered, Vertical Slice, hexagonal, Clean, CQRS, Event Sourcing) and how to use them in three typical cases: a simple CRUD, a module of a modular monolith and a complex business domain. With PHP examples.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/software-architecture-crud-module-complex-domain/";
+          
+        },
+      },{id: "post-bash-from-scratch-shell-scripts-sh-vs-bash-and-safe-deployments",
         
           title: "Bash from scratch: shell scripts, sh vs bash, and safe deployments",
         

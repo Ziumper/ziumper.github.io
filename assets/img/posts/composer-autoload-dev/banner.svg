@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="composer conductor">
+<title>composer conductor</title>
+<defs>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="2.4" fill="#000" opacity="0.18"/>
+  </pattern>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+    <feOffset dx="5" dy="5" in="SourceAlpha" result="o"/>
+    <feFlood flood-color="#000" flood-opacity="0.85"/>
+    <feComposite in2="o" operator="in"/>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#1b1b1b"/>
+  </marker>
+</defs>
+<rect width="1200" height="620" fill="#fff"/>
+<clipPath id="P"><rect x="10" y="10" width="1180" height="600"/></clipPath><g clip-path="url(#P)"><rect x="10" y="10" width="1180" height="600" fill="#fbe7c6"/><rect x="10" y="10" width="1180" height="600" fill="url(#dots)"/><g transform="translate(300,10)"><line x1="40" y1="120" x2="560" y2="120" stroke="#1b1b1b" stroke-width="3"/><line x1="40" y1="138" x2="560" y2="138" stroke="#1b1b1b" stroke-width="3"/><line x1="40" y1="156" x2="560" y2="156" stroke="#1b1b1b" stroke-width="3"/><line x1="40" y1="174" x2="560" y2="174" stroke="#1b1b1b" stroke-width="3"/><line x1="40" y1="192" x2="560" y2="192" stroke="#1b1b1b" stroke-width="3"/><ellipse cx="140" cy="138" rx="16" ry="12" fill="#1b1b1b" transform="rotate(-20 140 138)"/><line x1="154" y1="134" x2="154" y2="74" stroke="#1b1b1b" stroke-width="4"/><g transform="rotate(0 150 208)"><g filter="url(#shadow)"><rect x="110.68" y="182" width="78.64" height="52" rx="8" fill="#7fe39f" stroke="#1b1b1b" stroke-width="4"/></g><text x="150" y="214.48" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="18" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >src/</text></g><ellipse cx="300" cy="102" rx="16" ry="12" fill="#1b1b1b" transform="rotate(-20 300 102)"/><line x1="314" y1="98" x2="314" y2="38" stroke="#1b1b1b" stroke-width="4"/><g transform="rotate(0 310 172)"><g filter="url(#shadow)"><rect x="259.52" y="146" width="100.96" height="52" rx="8" fill="#7fc4ff" stroke="#1b1b1b" stroke-width="4"/></g><text x="310" y="178.48" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="18" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >tests/</text></g><ellipse cx="460" cy="156" rx="16" ry="12" fill="#1b1b1b" transform="rotate(-20 460 156)"/><line x1="474" y1="152" x2="474" y2="92" stroke="#1b1b1b" stroke-width="4"/><g transform="rotate(0 470 218)"><g filter="url(#shadow)"><rect x="413.94" y="192" width="112.12" height="52" rx="8" fill="#ffd36b" stroke="#1b1b1b" stroke-width="4"/></g><text x="470" y="224.48" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="18" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >vendor/</text></g><g transform="translate(300,585) scale(1.8)" stroke-linejoin="round">
+<path d="M-30,-82 L-56,-128" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/><path d="M-30,-82 L-56,-128" stroke="#3a3f4b" stroke-width="9" stroke-linecap="round"/><path d="M30,-82 L56,-128" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/><path d="M30,-82 L56,-128" stroke="#3a3f4b" stroke-width="9" stroke-linecap="round"/><circle cx="-56" cy="-128" r="9" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="3"/><circle cx="56" cy="-128" r="9" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="-24" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="6" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+<path d="M-32,-90 Q0,-100 32,-90 L28,-26 L-28,-26 Z" fill="#3a3f4b" stroke="#1b1b1b" stroke-width="4"/>
+<circle cx="0" cy="-138" r="34" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="4"/>
+<path d="M-34,-140 Q-36,-178 0,-176 Q36,-178 34,-140 Q22,-160 0,-156 Q-20,-160 -34,-140 Z" fill="#5a3a22" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-13" cy="-138" r="4.5" fill="#1b1b1b"/><circle cx="13" cy="-138" r="4.5" fill="#1b1b1b"/>
+<line x1="-12" y1="-114" x2="12" y2="-114" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/></g><line x1="400" y1="350" x2="470" y2="270" stroke="#1b1b1b" stroke-width="7" stroke-linecap="round"/><line x1="400" y1="350" x2="470" y2="270" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M270,440 L300,465 L330,440 L300,452 Z" fill="#fff" stroke="#1b1b1b" stroke-width="3"/></g></g><rect x="10" y="10" width="1180" height="600" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+</svg>

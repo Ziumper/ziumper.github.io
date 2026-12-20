@@ -48,7 +48,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/pl/cv/";
           },
-        },{id: "post-bash-od-podstaw-skrypty-powłoki-różnice-między-sh-i-bash-oraz-bezpieczne-wdrożenia",
+        },{id: "post-jaką-architekturę-wybrać-crud-moduł-modularnego-monolitu-i-złożona-domena",
+        
+          title: "Jaką architekturę wybrać? CRUD, moduł modularnego monolitu i złożona domena",
+        
+        description: "Przegląd architektur oprogramowania (warstwowa, Vertical Slice, heksagonalna, Clean, CQRS, Event Sourcing) i ich zastosowanie w trzech typowych przypadkach: prostym CRUD-zie, module modularnego monolitu i złożonej domenie biznesowej. Z przykładami w PHP.",
+        section: "Posty",
+        handler: () => {
+          
+            window.location.href = "/pl/blog/2026/software-architecture-crud-module-complex-domain/";
+          
+        },
+      },{id: "post-bash-od-podstaw-skrypty-powłoki-różnice-między-sh-i-bash-oraz-bezpieczne-wdrożenia",
         
           title: "Bash od podstaw: skrypty powłoki, różnice między sh i bash oraz bezpieczne wdrożenia...",
         

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="n8n">
+<title>n8n</title>
+<defs>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="2.4" fill="#000" opacity="0.18"/>
+  </pattern>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+    <feOffset dx="5" dy="5" in="SourceAlpha" result="o"/>
+    <feFlood flood-color="#000" flood-opacity="0.85"/>
+    <feComposite in2="o" operator="in"/>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#1b1b1b"/>
+  </marker>
+</defs>
+<rect width="600" height="600" fill="#fff"/>
+<clipPath id="P"><rect x="10" y="10" width="580" height="580"/></clipPath><g clip-path="url(#P)"><rect x="10" y="10" width="580" height="580" fill="#1e2230"/><rect x="10" y="10" width="580" height="580" fill="url(#dots)"/><line x1="110" y1="150" x2="300" y2="110" stroke="#1b1b1b" stroke-width="6"/><line x1="300" y1="110" x2="490" y2="170" stroke="#1b1b1b" stroke-width="6"/><line x1="110" y1="150" x2="200" y2="300" stroke="#1b1b1b" stroke-width="6"/><line x1="200" y1="300" x2="420" y2="330" stroke="#1b1b1b" stroke-width="6"/><line x1="300" y1="110" x2="420" y2="330" stroke="#1b1b1b" stroke-width="6"/><g filter="url(#shadow)"><circle cx="110" cy="150" r="38" fill="#ffd36b" stroke="#1b1b1b" stroke-width="5"/></g><circle cx="110" cy="150" r="12" fill="#fff" stroke="#1b1b1b" stroke-width="3"/><g filter="url(#shadow)"><circle cx="300" cy="110" r="38" fill="#7fc4ff" stroke="#1b1b1b" stroke-width="5"/></g><circle cx="300" cy="110" r="12" fill="#fff" stroke="#1b1b1b" stroke-width="3"/><g filter="url(#shadow)"><circle cx="490" cy="170" r="38" fill="#7fe39f" stroke="#1b1b1b" stroke-width="5"/></g><circle cx="490" cy="170" r="12" fill="#fff" stroke="#1b1b1b" stroke-width="3"/><g filter="url(#shadow)"><circle cx="200" cy="300" r="38" fill="#ff8fab" stroke="#1b1b1b" stroke-width="5"/></g><circle cx="200" cy="300" r="12" fill="#fff" stroke="#1b1b1b" stroke-width="3"/><g filter="url(#shadow)"><circle cx="420" cy="330" r="38" fill="#d7b4ff" stroke="#1b1b1b" stroke-width="5"/></g><circle cx="420" cy="330" r="12" fill="#fff" stroke="#1b1b1b" stroke-width="3"/><g transform="translate(300,470) rotate(-28)"><rect x="-170" y="-22" width="250" height="44" rx="20" fill="#ff7a45" stroke="#1b1b1b" stroke-width="6"/><path d="M80,-50 a60,60 0 1 1 0,100 l0,-30 l40,0 l0,-40 l-40,0 z" fill="#ff7a45" stroke="#1b1b1b" stroke-width="6" stroke-linejoin="round"/><rect x="-150" y="-10" width="120" height="20" rx="10" fill="#ffb38a"/></g><polygon points="562.0,500.0 540.7,510.9 553.7,531.0 529.8,529.8 531.0,553.7 510.9,540.7 500.0,562.0 489.1,540.7 469.0,553.7 470.2,529.8 446.3,531.0 459.3,510.9 438.0,500.0 459.3,489.1 446.3,469.0 470.2,470.2 469.0,446.3 489.1,459.3 500.0,438.0 510.9,459.3 531.0,446.3 529.8,470.2 553.7,469.0 540.7,489.1" fill="#fff36b" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/><text x="500" y="510.5" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="30" font-weight="bold" text-anchor="middle" fill="#1b1b1b" transform="rotate(-8 500 500)">n8n</text></g><rect x="10" y="10" width="580" height="580" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+</svg>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="netbeans">
+<title>netbeans</title>
+<defs>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="2.4" fill="#000" opacity="0.18"/>
+  </pattern>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+    <feOffset dx="5" dy="5" in="SourceAlpha" result="o"/>
+    <feFlood flood-color="#000" flood-opacity="0.85"/>
+    <feComposite in2="o" operator="in"/>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#1b1b1b"/>
+  </marker>
+</defs>
+<rect width="1200" height="620" fill="#fff"/>
+<clipPath id="P"><rect x="10" y="10" width="1180" height="600"/></clipPath><g clip-path="url(#P)"><rect x="10" y="10" width="1180" height="600" fill="#dfe7ff"/><rect x="10" y="10" width="1180" height="600" fill="url(#dots)"/><g transform="translate(300,10)"><g filter="url(#shadow)"><rect x="60" y="80" width="480" height="340" rx="12" fill="#fff" stroke="#1b1b1b" stroke-width="5"/></g><rect x="60" y="80" width="480" height="40" rx="12" fill="#3a3f4b" stroke="#1b1b1b" stroke-width="5"/><text x="300" y="107" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle" fill="#fff" >Apache NetBeans</text><rect x="60" y="120" width="130" height="300" fill="#e6ecf5" stroke="#1b1b1b" stroke-width="3"/><rect x="210" y="150" width="260" height="14" rx="6" fill="#7fc4ff"/><rect x="210" y="190" width="223" height="14" rx="6" fill="#7fe39f"/><rect x="210" y="230" width="186" height="14" rx="6" fill="#ffd36b"/><rect x="210" y="270" width="149" height="14" rx="6" fill="#d7b4ff"/><rect x="210" y="310" width="232" height="14" rx="6" fill="#ff8fab"/><g transform="translate(150,450)" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"><path d="M0,-80 L70,-45 L0,-10 L-70,-45 Z" fill="#7fc4ff"/><path d="M-70,-45 L0,-10 L0,70 L-70,35 Z" fill="#3b6ea5"/><path d="M70,-45 L0,-10 L0,70 L70,35 Z" fill="#1b4f8a"/></g><g transform="translate(420,480) rotate(10)"><path d="M-60,-40 L-15,-40 a18,18 0 1 1 30,0 L60,-40 L60,5 a18,18 0 1 1 0,30 L60,60 L-60,60 Z" fill="#ff7a45" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/><text x="0" y="30" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >PHP</text></g></g></g><rect x="10" y="10" width="1180" height="600" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+</svg>

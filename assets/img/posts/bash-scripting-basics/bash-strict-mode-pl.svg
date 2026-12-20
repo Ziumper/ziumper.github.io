@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="Bez set -e / Z set -Eeuo pipefail">
+<title>Bez set -e / Z set -Eeuo pipefail</title>
+<defs>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="6" cy="6" r="2.4" fill="#000" opacity="0.18"/>
+  </pattern>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+    <feOffset dx="5" dy="5" in="SourceAlpha" result="o"/>
+    <feFlood flood-color="#000" flood-opacity="0.85"/>
+    <feComposite in2="o" operator="in"/>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#1b1b1b"/>
+  </marker>
+</defs>
+<rect width="1200" height="620" fill="#fff"/>
+<clipPath id="L"><rect x="10" y="10" width="585" height="600"/></clipPath><g clip-path="url(#L)"><rect x="10" y="10" width="585" height="600" fill="#ffd6e3"/><rect x="10" y="10" width="585" height="600" fill="url(#dots)"/><g filter="url(#shadow)"><rect x="40" y="90" width="525" height="190" rx="10" fill="#1e2230" stroke="#1b1b1b" stroke-width="5"/></g><rect x="40" y="90" width="525" height="36" rx="10" fill="#3a3f4b" stroke="#1b1b1b" stroke-width="5"/><circle cx="62" cy="108" r="7" fill="#ff6b6b"/><circle cx="84" cy="108" r="7" fill="#ffd36b"/><circle cx="106" cy="108" r="7" fill="#3bd16f"/><text x="302.5" y="114" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#c9ccd4" >bash</text><text x="58" y="156" font-family="monospace" font-size="17" font-weight="bold" text-anchor="start" fill="#fff" >$ cd /srv/app/releases/new</text><text x="58" y="184" font-family="monospace" font-size="17" font-weight="bold" text-anchor="start" fill="#ff6b6b" >No such file or directory</text><text x="58" y="212" font-family="monospace" font-size="17" font-weight="bold" text-anchor="start" fill="#fff" >$ rm -rf ./*</text><text x="58" y="240" font-family="monospace" font-size="17" font-weight="bold" text-anchor="start" fill="#ff6b6b" >removed 'index.php'</text><text x="58" y="268" font-family="monospace" font-size="17" font-weight="bold" text-anchor="start" fill="#ff6b6b" >removed 'vendor/'...</text><g transform="translate(400,590) scale(1.0)" stroke-linejoin="round">
+<path d="M-40,-70 L-70,-52" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/><path d="M-40,-70 L-70,-52" stroke="#4fb3ff" stroke-width="7" stroke-linecap="round"/>
+<path d="M40,-70 L78,-62" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/><path d="M40,-70 L78,-62" stroke="#4fb3ff" stroke-width="7" stroke-linecap="round"/>
+<rect x="-26" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="10" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="-42" y="-84" width="84" height="68" rx="10" fill="#4fb3ff" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="-20" y="-70" width="40" height="26" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-8" cy="-57" r="4" fill="#ff3b3b"/><circle cx="6" cy="-57" r="4" fill="#3bd16f"/>
+<line x1="0" y1="-160" x2="0" y2="-178" stroke="#1b1b1b" stroke-width="4"/>
+<circle cx="0" cy="-182" r="7" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="-40" y="-160" width="80" height="70" rx="16" fill="#4fb3ff" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="-48" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="38" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-17" cy="-128" r="5" fill="#1b1b1b"/><circle cx="17" cy="-128" r="5" fill="#1b1b1b"/>
+<path d="M-16,-108 Q0,-96 16,-108" fill="none" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/></g><g><path d="M367.8,385.6 L405,400 L435.8,385.6 Z" fill="#fff" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/><ellipse cx="400" cy="345" rx="125" ry="52" fill="#fff" stroke="#1b1b1b" stroke-width="4"/><path d="M367.8,385.6 L405,400 L435.8,385.6 Z" fill="#fff"/><ellipse cx="400" cy="345" rx="123" ry="50" fill="#fff"/><text x="400" y="340.3" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="21" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >Błąd? Lecimy</text><text x="400" y="364.4" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="21" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >dalej!</text></g><g transform="translate(130,595) scale(1.0)" stroke-linejoin="round">
+<path d="M-30,-82 L-56,-128" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/><path d="M-30,-82 L-56,-128" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/><path d="M30,-82 L56,-128" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/><path d="M30,-82 L56,-128" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/><circle cx="-56" cy="-128" r="9" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="3"/><circle cx="56" cy="-128" r="9" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="-24" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="6" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+<path d="M-32,-90 Q0,-100 32,-90 L28,-26 L-28,-26 Z" fill="#ff7a45" stroke="#1b1b1b" stroke-width="4"/>
+<circle cx="0" cy="-138" r="34" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="4"/>
+<path d="M-34,-140 Q-36,-178 0,-176 Q36,-178 34,-140 Q22,-160 0,-156 Q-20,-160 -34,-140 Z" fill="#5a3a22" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-13" cy="-138" r="4.5" fill="#1b1b1b"/><circle cx="13" cy="-138" r="4.5" fill="#1b1b1b"/>
+<ellipse cx="0" cy="-114" rx="10" ry="13" fill="#1b1b1b"/><ellipse cx="0" cy="-108" rx="6" ry="4" fill="#ff6b6b"/><path d="M30,-160 q8,12 0,18 q-8,-6 0,-18 z" fill="#7fd3ff" stroke="#1b1b1b" stroke-width="2"/><path d="M-40,-150 q7,10 0,15 q-7,-5 0,-15 z" fill="#7fd3ff" stroke="#1b1b1b" stroke-width="2"/></g><polygon points="212.0,340.0 190.7,350.9 203.7,371.0 179.8,369.8 181.0,393.7 160.9,380.7 150.0,402.0 139.1,380.7 119.0,393.7 120.2,369.8 96.3,371.0 109.3,350.9 88.0,340.0 109.3,329.1 96.3,309.0 120.2,310.2 119.0,286.3 139.1,299.3 150.0,278.0 160.9,299.3 181.0,286.3 179.8,310.2 203.7,309.0 190.7,329.1" fill="#fff36b" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/><text x="150" y="347.7" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b" transform="rotate(-8 150 340)">NIEEE!</text></g><g filter="url(#shadow)"><rect x="24" y="24" width="185" height="50" fill="#ff8fab" stroke="#1b1b1b" stroke-width="4"/></g><text x="116.5" y="58.1" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >Bez set -e</text><rect x="10" y="10" width="585" height="600" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+<clipPath id="R"><rect x="605" y="10" width="585" height="600"/></clipPath><g clip-path="url(#R)"><rect x="605" y="10" width="585" height="600" fill="#d9f7c9"/><rect x="605" y="10" width="585" height="600" fill="url(#dots)"/><g filter="url(#shadow)"><rect x="635" y="90" width="525" height="190" rx="10" fill="#1e2230" stroke="#1b1b1b" stroke-width="5"/></g><rect x="635" y="90" width="525" height="36" rx="10" fill="#3a3f4b" stroke="#1b1b1b" stroke-width="5"/><circle cx="657" cy="108" r="7" fill="#ff6b6b"/><circle cx="679" cy="108" r="7" fill="#ffd36b"/><circle cx="701" cy="108" r="7" fill="#3bd16f"/><text x="897.5" y="114" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#c9ccd4" >bash</text><text x="653" y="156" font-family="monospace" font-size="17" font-weight="bold" text-anchor="start" fill="#fff" >$ cd /srv/app/releases/new</text><text x="653" y="184" font-family="monospace" font-size="17" font-weight="bold" text-anchor="start" fill="#ff6b6b" >No such file or directory</text><text x="653" y="212" font-family="monospace" font-size="17" font-weight="bold" text-anchor="start" fill="#ffd36b" >Skrypt przerwany.</text><text x="653" y="240" font-family="monospace" font-size="17" font-weight="bold" text-anchor="start" fill="#ffd36b" >exit code: 1</text><g transform="translate(995,590) scale(1.0)" stroke-linejoin="round">
+<path d="M-40,-70 L-70,-52" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/><path d="M-40,-70 L-70,-52" stroke="#4fb3ff" stroke-width="7" stroke-linecap="round"/>
+<path d="M40,-70 L78,-62" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/><path d="M40,-70 L78,-62" stroke="#4fb3ff" stroke-width="7" stroke-linecap="round"/>
+<rect x="-26" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="10" y="-18" width="16" height="18" fill="#888" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="-42" y="-84" width="84" height="68" rx="10" fill="#4fb3ff" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="-20" y="-70" width="40" height="26" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-8" cy="-57" r="4" fill="#ff3b3b"/><circle cx="6" cy="-57" r="4" fill="#3bd16f"/>
+<line x1="0" y1="-160" x2="0" y2="-178" stroke="#1b1b1b" stroke-width="4"/>
+<circle cx="0" cy="-182" r="7" fill="#ff3b3b" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="-40" y="-160" width="80" height="70" rx="16" fill="#4fb3ff" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="-48" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="38" y="-134" width="10" height="22" rx="3" fill="#888" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="17" cy="-128" r="11" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-17" cy="-128" r="5" fill="#1b1b1b"/><circle cx="17" cy="-128" r="5" fill="#1b1b1b"/>
+<ellipse cx="0" cy="-104" rx="7" ry="8" fill="#1b1b1b"/></g><g><path d="M962.8,385.6 L1000,400 L1030.8,385.6 Z" fill="#fff" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/><ellipse cx="995" cy="345" rx="150" ry="52" fill="#fff" stroke="#1b1b1b" stroke-width="4"/><path d="M962.8,385.6 L1000,400 L1030.8,385.6 Z" fill="#fff"/><ellipse cx="995" cy="345" rx="148" ry="50" fill="#fff"/><text x="995" y="340.3" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="21" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >Stop. Coś poszło</text><text x="995" y="364.4" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="21" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >nie tak.</text></g><g transform="translate(735,595) scale(1.0)" stroke-linejoin="round">
+<path d="M-30,-82 L-48,-34" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/><path d="M-30,-82 L-48,-34" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/><path d="M30,-82 L48,-34" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/><path d="M30,-82 L48,-34" stroke="#ff7a45" stroke-width="9" stroke-linecap="round"/><circle cx="-48" cy="-34" r="9" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="3"/><circle cx="48" cy="-34" r="9" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="-24" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+<rect x="6" y="-30" width="18" height="30" fill="#2f3e6b" stroke="#1b1b1b" stroke-width="4"/>
+<path d="M-32,-90 Q0,-100 32,-90 L28,-26 L-28,-26 Z" fill="#ff7a45" stroke="#1b1b1b" stroke-width="4"/>
+<circle cx="0" cy="-138" r="34" fill="#f6c9a0" stroke="#1b1b1b" stroke-width="4"/>
+<path d="M-34,-140 Q-36,-178 0,-176 Q36,-178 34,-140 Q22,-160 0,-156 Q-20,-160 -34,-140 Z" fill="#5a3a22" stroke="#1b1b1b" stroke-width="3"/>
+<circle cx="-13" cy="-138" r="4.5" fill="#1b1b1b"/><circle cx="13" cy="-138" r="4.5" fill="#1b1b1b"/>
+<path d="M-14,-118 Q0,-104 14,-118" fill="none" stroke="#1b1b1b" stroke-width="4" stroke-linecap="round"/></g><g><path d="M709.2,395.9 L740,420 L777.2,395.9 Z" fill="#fff" stroke="#1b1b1b" stroke-width="4" stroke-linejoin="round"/><ellipse cx="745" cy="360" rx="80" ry="46" fill="#fff" stroke="#1b1b1b" stroke-width="4"/><path d="M709.2,395.9 L740,420 L777.2,395.9 Z" fill="#fff"/><ellipse cx="745" cy="360" rx="78" ry="44" fill="#fff"/><text x="745" y="369.1" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >Uff!</text></g></g><g filter="url(#shadow)"><rect x="619" y="24" width="336" height="50" fill="#7fe39f" stroke="#1b1b1b" stroke-width="4"/></g><text x="787.0" y="58.1" font-family="'Comic Sans MS','Comic Relief','Comic Neue','Chalkboard SE',cursive" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b1b1b" >Z set -Eeuo pipefail</text><rect x="605" y="10" width="585" height="600" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+</svg>
