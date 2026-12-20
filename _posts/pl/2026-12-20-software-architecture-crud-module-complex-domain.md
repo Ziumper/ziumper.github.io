@@ -509,13 +509,13 @@ Warto znać te koszty, bo dobra decyzja architektoniczna to zawsze kompromis, a 
 
 ## Porównanie
 
-|                       | CRUD                              | Moduł modularnego monolitu                        | Złożona domena                       |
-| --------------------- | --------------------------------- | ------------------------------------------------- | ------------------------------------ |
-| **Architektura**      | Warstwowa lub Vertical Slice      | Bounded context z publicznym API, wnętrze dowolne | Heksagonalna lub Clean + DDD         |
-| **Model**             | Encje ORM                         | Własny model i własne dane                        | Bogaty model domenowy                |
-| **Gdzie jest logika** | W serwisach, prosta               | Zależy od modułu                                  | W agregatach i value objectach       |
-| **Komunikacja**       | Bezpośrednio z bazą przez ORM     | Kontrakty i zdarzenia między modułami             | Porty i adaptery, zdarzenia domenowe |
-| **Główne ryzyko**     | Rozrost reguł bez refaktoryzacji  | Łamanie granic modułów                            | Przerost formy                       |
+|                       | CRUD                             | Moduł modularnego monolitu                        | Złożona domena                       |
+| --------------------- | -------------------------------- | ------------------------------------------------- | ------------------------------------ |
+| **Architektura**      | Warstwowa lub Vertical Slice     | Bounded context z publicznym API, wnętrze dowolne | Heksagonalna lub Clean + DDD         |
+| **Model**             | Encje ORM                        | Własny model i własne dane                        | Bogaty model domenowy                |
+| **Gdzie jest logika** | W serwisach, prosta              | Zależy od modułu                                  | W agregatach i value objectach       |
+| **Komunikacja**       | Bezpośrednio z bazą przez ORM    | Kontrakty i zdarzenia między modułami             | Porty i adaptery, zdarzenia domenowe |
+| **Główne ryzyko**     | Rozrost reguł bez refaktoryzacji | Łamanie granic modułów                            | Przerost formy                       |
 
 ## Podsumowanie
 

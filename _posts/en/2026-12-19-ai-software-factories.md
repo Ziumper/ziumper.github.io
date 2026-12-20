@@ -60,14 +60,14 @@ a specification in and delivers working software out, with no human writing or r
 Shapiro's scale structures the conversation well, because it lets you ask "which level are we at?"
 instead of arguing about whether you "use AI":
 
-| Level | Car analogy                | What the work looks like                                                                        |
-| ----- | -------------------------- | ----------------------------------------------------------------------------------------------- |
-| 0     | "Your parents' Volvo"      | The code is entirely yours. AI at most suggests syntax.                                         |
-| 1     | Cruise control, lane-keep  | You hand off discrete, narrow tasks: "write a unit test for this function".                     |
+| Level | Car analogy                | What the work looks like                                                                             |
+| ----- | -------------------------- | ---------------------------------------------------------------------------------------------------- |
+| 0     | "Your parents' Volvo"      | The code is entirely yours. AI at most suggests syntax.                                              |
+| 1     | Cruise control, lane-keep  | You hand off discrete, narrow tasks: "write a unit test for this function".                          |
 | 2     | Highway autopilot          | You pair-program with AI in a continuous conversation. The author puts 90% of "AI-native" devs here. |
-| 3     | A Waymo with safety driver | The agent writes, you read. "Your life is diffs." Almost everyone tops out at this level.       |
-| 4     | Robotaxi                   | You write a spec, leave for a few hours, come back and check that the tests pass.               |
-| 5     | Dark factory               | A black box turns specs into software. No human is needed in the loop.                          |
+| 3     | A Waymo with safety driver | The agent writes, you read. "Your life is diffs." Almost everyone tops out at this level.            |
+| 4     | Robotaxi                   | You write a spec, leave for a few hours, come back and check that the tests pass.                    |
+| 5     | Dark factory               | A black box turns specs into software. No human is needed in the loop.                               |
 
 {% include figure.liquid path="assets/img/posts/ai-software-factories/levels-en.svg" class="img-fluid rounded z-depth-1" alt="Six-panel comic: levels of autonomy from writing everything by hand to a dark factory where robots work with the lights off" zoomable=true %}
 
@@ -238,12 +238,12 @@ ask on Slack. The agent will guess.
 **A spec lives briefly, an ADR lives long.** A spec covers one task and becomes history once the PR
 is merged. An ADR applies to every following task in its area. The simplest way to split it:
 
-| Artifact    | Which question it answers           | How long it applies   |
-| ----------- | ----------------------------------- | --------------------- |
-| `AGENTS.md` | How do we work in this repository?  | All the time          |
-| ADR         | Why this way? What are the limits?  | Until superseded      |
-| Spec        | What do we build in this task?      | Until the PR merges   |
-| Tests       | Does it work?                       | As long as the code   |
+| Artifact    | Which question it answers          | How long it applies |
+| ----------- | ---------------------------------- | ------------------- |
+| `AGENTS.md` | How do we work in this repository? | All the time        |
+| ADR         | Why this way? What are the limits? | Until superseded    |
+| Spec        | What do we build in this task?     | Until the PR merges |
+| Tests       | Does it work?                      | As long as the code |
 
 **Review at scale.** With dozens of agent PRs a day nobody remembers every decision. A reviewer agent,
 however, can get the accepted ADRs and check every diff against them. The human reviewer then gets

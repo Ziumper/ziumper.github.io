@@ -244,12 +244,12 @@ na Slacku. Agent zgadnie.
 już historią. ADR obowiązuje przy każdym kolejnym zadaniu w danym obszarze. Najprościej rozdzielić
 to tak:
 
-| Artefakt     | Na jakie pytanie odpowiada        | Jak długo obowiązuje   |
-| ------------ | --------------------------------- | ---------------------- |
-| `AGENTS.md`  | Jak pracować w tym repozytorium?  | Cały czas              |
-| ADR          | Dlaczego tak? Jakie są granice?   | Do zastąpienia nowym   |
-| Specyfikacja | Co zbudować w tym zadaniu?        | Do scalenia PR-a       |
-| Testy        | Czy to działa?                    | Tak długo jak kod      |
+| Artefakt     | Na jakie pytanie odpowiada       | Jak długo obowiązuje |
+| ------------ | -------------------------------- | -------------------- |
+| `AGENTS.md`  | Jak pracować w tym repozytorium? | Cały czas            |
+| ADR          | Dlaczego tak? Jakie są granice?  | Do zastąpienia nowym |
+| Specyfikacja | Co zbudować w tym zadaniu?       | Do scalenia PR-a     |
+| Testy        | Czy to działa?                   | Tak długo jak kod    |
 
 **Review na skalę.** Przy kilkudziesięciu PR-ach dziennie od agentów nikt nie pamięta wszystkich
 decyzji. Za to agent-recenzent może dostać zaakceptowane ADR-y i sprawdzić każdy diff pod kątem

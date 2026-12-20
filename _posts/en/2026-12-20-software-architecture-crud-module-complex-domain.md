@@ -509,13 +509,13 @@ These costs are worth knowing, because a good architecture decision is always a 
 
 ## Comparison
 
-|                    | CRUD                                  | Modular monolith module                           | Complex domain                       |
-| ------------------ | ------------------------------------- | ------------------------------------------------- | ------------------------------------ |
-| **Architecture**   | Layered or Vertical Slice             | Bounded context with a public API, any internals  | Hexagonal or Clean + DDD             |
-| **Model**          | ORM entities                          | Own model and own data                            | Rich domain model                    |
-| **Where logic is** | In services, simple                   | Depends on the module                             | In aggregates and value objects      |
-| **Communication**  | Directly with the database via ORM    | Contracts and events between modules              | Ports and adapters, domain events    |
-| **Main risk**      | Growing rules without refactoring     | Broken module boundaries                          | Overengineering                      |
+|                    | CRUD                               | Modular monolith module                          | Complex domain                    |
+| ------------------ | ---------------------------------- | ------------------------------------------------ | --------------------------------- |
+| **Architecture**   | Layered or Vertical Slice          | Bounded context with a public API, any internals | Hexagonal or Clean + DDD          |
+| **Model**          | ORM entities                       | Own model and own data                           | Rich domain model                 |
+| **Where logic is** | In services, simple                | Depends on the module                            | In aggregates and value objects   |
+| **Communication**  | Directly with the database via ORM | Contracts and events between modules             | Ports and adapters, domain events |
+| **Main risk**      | Growing rules without refactoring  | Broken module boundaries                         | Overengineering                   |
 
 ## Summary
 
